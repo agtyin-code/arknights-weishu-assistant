@@ -1,3 +1,42 @@
+# 卫戍助手 0.13.0-preview.9 预览版
+
+2026 年 12 月 11 日 · 上一个公开版本 **0.13.0-preview.8**
+
+这次更新为流派与运营资料接入独立订阅。先升级一次助手，之后兼容当前游戏规则的新增打法和资料修订可以通过 JSON 更新，沿用原来的图鉴、流派与拿牌入口。
+
+## 这次更新
+
+- **打法资料可以独立更新。** 当前规则 `V3_1_1` 的资料使用独立版本号，从第 1 版开始，与助手版本号分别记录。
+- **继续使用熟悉的入口。** 订阅资料进入原来的流派推荐与运营说明，不需要另装资料查看器。
+- **日常只发资料。** 后续新增打法优先更新资料 JSON；没有新增或修订时跳过发布。游戏更新需要适配，或确认助手存在软件问题时，再发布程序版本。
+- **保留已有功能。** 商店与悬赏信息、图鉴、推演详情、个人输出统计和战绩继续在原来的位置使用。
+
+[当前规则资料](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/strategy-packs/V3_1_1/current.json)使用 GitHub 内容接口分发。资料包只包含声明的资料，不执行下载的脚本。
+
+资料检查沿用启动时和默认每 30 分钟的检查节奏，受现有自动检查设置控制；开启自动下载时，助手在后台获取独立 JSON，不弹出安装提示。原「检查更新」在开启自动下载时也会检查资料，「下载更新」同样会触发获取。新资料在**下次启动助手后生效**。断网、包不适用或校验失败时，继续使用有效缓存或内置资料。
+
+## 下载与升级
+
+| 文件 | 用途 |
+| --- | --- |
+| [Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-setup.exe) | 退出旧助手后运行，安装后照常启动。 |
+| [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-portable.zip) | 完整解压后运行 `启动助手.cmd`。 |
+| [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/SHA256SUMS.txt) | 核对两个下载文件。 |
+
+**本版为普通更新。** 助手启动时校验本机版本并检查程序更新，运行期间默认每 30 分钟静默检查；可用安装包在后台下载和校验，等游戏关闭后提示，由你确认安装。只有明确标记为重大或安全更新并附有原因时，才允许局内提醒。
+
+## 使用范围
+
+资料版本与游戏规则分别匹配。当前资料针对 `V3_1_1`；游戏规则变化后，需要重新核对适用性。新增打法是运营参考，实际拿牌仍取决于本局策略、可用盟约、商店与阵容。
+
+本版未新增关于零漏预测准确率的验证结论。沿用的经验粗估回放只有 **1 场对局**，12 个回合可估计，以 50% 为界对上了 10 轮是否零漏。中途已发生漏怪可以确认有漏，零漏需要完整结束计数。相关样本范围与遗漏机制仍可在原推演详情中核对。
+
+**纯粹用爱发电，下载和使用都免费。** 分享和修改时请保留来源、协议与改动说明；原版、套壳版及基于本项目改出的成品均禁止售卖。[开发者协议](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/LICENSE.md)
+
+[完整功能介绍](https://github.com/agtyin-code/arknights-weishu-assistant#readme) · [上一公开版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.8) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+
+---
+
 # 卫戍助手 0.13.0-preview.8 预览版
 
 2026 年 12 月 5 日 · 上一个公开版本 **0.12.0-preview.11**

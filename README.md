@@ -2,17 +2,16 @@
 
 ## 更新说明
 
-**0.13.0-preview.8 预览版** · 2026 年 12 月 5 日 · 上一个公开版本 0.12.0-preview.11
+**0.13.0-preview.9 预览版** · 2026 年 12 月 11 日 · 上一个公开版本 0.13.0-preview.8
 
-- **适配 12 月 2 日后的卫戍协议。** 更新客户端读取和本版干员、盟约、装备、策略及敌人资料，继续读取商店、阵容、队伍、战斗和 Boss 已上报的个人伤害。
-- **商店与悬赏都有入口。** 已核对卡位的界面继续贴卡显示，其他布局可打开完整商品或悬赏列表，查看每项的资料、费用与奖励。
-- **经验粗估与推演详情。** 准备阶段可查看有依据的经验粗估。点顶部统计区域，翻页查看过往记录、阵容情景、技能覆盖和缺少的数据。战斗中已漏怪或打完零漏时，显示本轮实况。
-- **宽屏和小窗重新排版。** 主面板、统计文字和详情页按窗口空间调整，保留关闭、翻页和隐藏开关。
-- **后台准备更新。** 启动时校验本机版本并检查更新，运行期间默认每 30 分钟静默检查。发现可用版本后后台下载，普通更新等游戏关闭后再提示并由你确认安装。本版属于普通更新，明确标记的重大或安全更新才允许局内提醒。
+- **一次升级，接入打法资料订阅。** 当前 `V3_1_1` 规则的流派与运营资料使用独立版本号，新增打法和资料修订可通过 JSON 更新，继续在原来的流派与拿牌入口查看。
+- **日常只更新资料。** 没有新增或修订就跳过发布；游戏更新需要适配，或确认软件问题时，再发布程序版本。
+- **保留现有对局功能。** 商店、悬赏、图鉴、推演详情、输出统计和战绩继续使用。经验粗估的既有回放范围仍只有 1 场，不新增准确率承诺。
+- **本版为普通更新。** 启动时校验本机版本并检查程序更新，运行期间默认每 30 分钟静默检查，可用安装包后台下载。普通更新等游戏关闭后提示并由你确认安装，明确的重大或安全更新才允许局内提醒。
 
-[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.8/WeishuAssistant-0.13.0-preview.8-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.8/WeishuAssistant-0.13.0-preview.8-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.8/SHA256SUMS.txt)
+[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/SHA256SUMS.txt)
 
-[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.8) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.9) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
 
 ## 这款助手能做什么？
 
@@ -36,7 +35,7 @@
 
 从旧版升级时，先退出助手，再运行新版安装包。适用于 **Windows x64** 和《明日方舟》PC 端。
 
-本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.8 属于普通更新。**
+本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.9 属于普通更新。**
 
 ## 功能目录
 
@@ -67,6 +66,14 @@
 ## 流派推荐
 
 「自动推荐」会结合场上、备战区、商店和本轮敌人选打法，来牌变化时也会给出转型建议。「手动选择」会沿你选定的打法继续推荐，可以按盟约和关键词找流派。想自己拿牌，选「我自己随心打」。进入战斗后还能看下一轮的拿牌计划。
+
+## 打法资料订阅
+
+从 **0.13.0-preview.9** 开始，兼容当前规则的流派与运营资料可独立更新。先升级一次助手，之后新增打法和资料修订通过 JSON 分发，沿用原来的「流派与拿牌」入口。当前规则为 `V3_1_1`，资料版本从第 1 版开始，与助手程序版本分别记录。
+
+[查看当前规则资料](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/strategy-packs/V3_1_1/current.json)。日常没有新增或修订就跳过发布；游戏更新需要适配，或确认助手存在软件问题时，再发布程序版本。具体打法仍要核对本局策略、可用盟约和来牌。
+
+资料检查沿用启动时和默认每 30 分钟的检查节奏，受现有自动检查设置控制；开启自动下载后后台获取 JSON。原「检查更新」在开启自动下载时也检查资料，「下载更新」同样会触发获取。新资料在**下次启动助手后生效**。断网、不适用或校验失败时，继续使用有效缓存或内置资料。
 
 ## 1到6本运营一图流
 
