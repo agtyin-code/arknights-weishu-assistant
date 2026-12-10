@@ -1,0 +1,3585 @@
+{
+  "contracts": {
+    "duet-courtyard-dec": {
+      "name": "复奏一本流 · 佩佩四合院",
+      "required_all": [
+        "佩佩"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "灵巧"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1sYkzzGEKE/",
+          "https://www.bilibili.com/video/BV1jRyGzFEqU/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1sYkzzGEKE/"
+      },
+      "status": "partial"
+    },
+    "egir-spacing-dec": {
+      "name": "阿戈尔 · 吞噬站位与复活",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "阿戈尔"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "iberia-agility-dec": {
+      "name": "灵巧伊比利亚 · 四本棘刺",
+      "required_all": [
+        "海沫"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "伊比利亚",
+        "灵巧"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1QUkvzyEfs/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1QUkvzyEfs/"
+      },
+      "status": "partial"
+    },
+    "iberia-stead-aggregate-dec": {
+      "name": "伊比利亚 · 三本坚守聚合",
+      "required_all": [
+        "旅骨",
+        "海沫"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "伊比利亚"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1WGWr6UEhb/",
+          "https://squad-pool.com/arknights-pacts?v=l&lu=iberia-3",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1WGWr6UEhb/"
+      },
+      "status": "partial"
+    },
+    "iberia-voyage-dec": {
+      "name": "引星棘刺 · 开局出航",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "伊比利亚"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "kazimierz-relief-dec": {
+      "name": "卡西米尔 · 最右替补轮换",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "卡西米尔"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "kjerag-mountain-dec": {
+      "name": "耶拉谢拉格 · 不眠雪山",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "谢拉格"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "kjerag-wind-dec": {
+      "name": "谢拉格 · 寒风冻结",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "谢拉格"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "leithanien-killzone-dec": {
+      "name": "莱塔尼亚 · 击倒叠层与召唤",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "莱塔尼亚"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "robot-fast-tech-dec": {
+      "entities": {
+        "“暴躁铁皮”": {
+          "source_kind": "strategy_granted",
+          "strategy_name": "暴躁铁皮"
+        }
+      },
+      "name": "森蚺大丑 · 速本兜底",
+      "required_all": [
+        "“暴躁铁皮”"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "协防干员"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1rskkz5E7E/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1rskkz5E7E/"
+      },
+      "status": "partial"
+    },
+    "robot-indom-agility-dec": {
+      "name": "森蚺大丑 · 不屈灵巧",
+      "required_all": [
+        "“暴躁铁皮”",
+        "砾",
+        "云迹"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "不屈"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1o8WR6CErt/",
+          "https://squad-pool.com/arknights-pacts?v=l&lu=tiepi-indom",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1o8WR6CErt/"
+      },
+      "status": "partial"
+    },
+    "russo-elite-dec": {
+      "name": "罗素精灵 · 精锐与中本组件",
+      "required_all": [
+        "承曦格雷伊",
+        "云迹"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "精准"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1N4Wb6DE9G/",
+          "https://squad-pool.com/arknights-pacts?v=l&lu=preci-russo",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1N4Wb6DE9G/"
+      },
+      "status": "partial"
+    },
+    "sargon-sand-dec": {
+      "name": "萨尔贡 · 技能流沙",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "萨尔贡"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "siracusa-chiave-two-dec": {
+      "name": "贾维二本叙 · 谢叙／维叙",
+      "required_all": [
+        "奥斯塔"
+      ],
+      "required_any": [],
+      "required_pacts_all": [
+        "叙拉古"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1xRkkz9EPK/",
+          "https://www.bilibili.com/video/BV13UkHzMEcV/",
+          "https://www.bilibili.com/video/BV12GkkzpEyQ/",
+          "https://www.bilibili.com/video/BV1E9kezpEC1/",
+          "https://www.bilibili.com/video/BV1z5kizoE1S/",
+          "https://www.bilibili.com/video/BV18YkizyEd1/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xRkkz9EPK/"
+      },
+      "status": "partial"
+    },
+    "siracusa-fear-dec": {
+      "name": "叙拉古 · 隐匿真伤",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "叙拉古"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "siracusa-suzuran-two-dec": {
+      "name": "铃兰二本叙 · 获得时再触发",
+      "required_all": [],
+      "required_any": [
+        [
+          "奥斯塔",
+          "雪猎",
+          "忍冬",
+          "耶拉"
+        ]
+      ],
+      "required_pacts_all": [
+        "叙拉古"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "access": "原作者公开view接口核对作者、发布时间、简介和合集；12月8日教学copyright=1。本次未完整播放或逐帧观看，增量提示仅采用作者明确写出的取舍与反例。",
+        "references": [
+          "https://www.bilibili.com/video/BV1HtC8zUEfW/",
+          "https://www.bilibili.com/video/BV19skoz6EwF/",
+          "https://www.bilibili.com/video/BV1vRkXzeEEo/",
+          "https://www.bilibili.com/video/BV1erkyz3EBB/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1HtC8zUEfW/"
+      },
+      "status": "partial"
+    },
+    "siracusa-tailor-dec": {
+      "name": "裁度叙拉古 · 双异常真伤",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "叙拉古"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    },
+    "ursus-freeze-dec": {
+      "name": "乌萨斯 · 转固定层与冻河",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "乌萨斯"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1DUkyziEiM/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1DUkyziEiM/"
+      },
+      "status": "partial"
+    },
+    "victoria-forge-dec": {
+      "name": "维多利亚 · 铺装升锤",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "维多利亚"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://www.bilibili.com/video/BV1FkkzzKEy7/",
+          "https://www.bilibili.com/video/BV1GskCzPEou/",
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://www.bilibili.com/video/BV1FkkzzKEy7/"
+      },
+      "status": "partial"
+    },
+    "yan-element-dec": {
+      "name": "炎 · 六炎元素爆发",
+      "required_all": [],
+      "required_any": [],
+      "required_pacts_all": [
+        "炎"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "references": [
+          "https://ak.hypergryph.com/news/6239",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+        ],
+        "url": "https://ak.hypergryph.com/news/6239"
+      },
+      "status": "partial"
+    }
+  },
+  "gameplayVersion": "V3_1_1",
+  "reviewedAt": "2026-12-11",
+  "revision": 1,
+  "routes": [
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "更新后攻略与完整对局",
+      "evidenceNote": "柠檬味の小小猪于12月3日21:35发布二本流攻略，简介附四局完整录像。作者的12.2后合集列有贾维队单人N20与多人终极、谢叙和维叙。贝洛内一技能有实战示例；以下拿牌取舍和停本条件按本版特质整理。 12月4日8:30作者补发发育偏差局，12回合才获得安洁莉娜；隐藏械的召唤车导致主力阵亡，支持补充晚来核心与首领站位应对。",
+      "final": [
+        [
+          "叙拉古",
+          6
+        ]
+      ],
+      "id": "siracusa-chiave-two-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "贾维二本叙 · 谢叙／维叙",
+      "pact": "叙拉古",
+      "requiredStrategies": [
+        "团伙行动"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "12月4日新增来源以公开视频信息接口的作者、发布日期和简介核对；未新增逐帧录像验收。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1xRkkz9EPK/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1xRkkz9EPK/",
+        "https://www.bilibili.com/video/BV13UkHzMEcV/",
+        "https://www.bilibili.com/video/BV12GkkzpEyQ/",
+        "https://www.bilibili.com/video/BV1E9kezpEC1/",
+        "https://www.bilibili.com/video/BV1z5kizoE1S/",
+        "https://www.bilibili.com/video/BV18YkizyEd1/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "二本开三叙，用免费刷新补本家",
+          "key": [
+            "奥斯塔",
+            "复奏",
+            "拉普兰德"
+          ],
+          "levelUp": "二本能守就停；本轮买牌钱优先。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "复奏",
+            "奥斯塔",
+            "哈洛德",
+            "角峰",
+            "雪猎"
+          ],
+          "pivot": "守不住先补战力，别为凑第四刷漏怪。",
+          "tips": [
+            [
+              "拉普兰德、复奏、奥斯塔各一名可在二本开三叙。奥斯塔获得时给免费刷新；复奏在本轮第一次主动刷新时才给已激活的本家叠层。",
+              null
+            ],
+            [
+              "贾维每回合内累计主动刷新4次，送一张不高于当前本数的叙拉古，每轮最多一次。已有免费次数先用，留够买命中牌的钱。",
+              null
+            ]
+          ],
+          "title": "二本起手",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "补前排和分支，避免空刷",
+          "key": [
+            "忍冬",
+            "斥罪",
+            "安洁莉娜"
+          ],
+          "levelUp": "三叙稳住、升完能买关键位再升。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "哈洛德",
+            "极光",
+            "凯瑟琳",
+            "涤火杰西卡",
+            "奥斯塔"
+          ],
+          "pivot": "谢牌多补控制；现有装备和维牌多转维叙。",
+          "tips": [
+            [
+              "有忍冬可拿获得时叠层，缺前排先拿斥罪。安洁莉娜将刷新次数折算成已激活盟约的层数，已用完本轮贾维奖励后按补位价值决定是否再刷。",
+              null
+            ],
+            [
+              "已有角峰、雪猎等可向谢叙补控制；已有哈洛德、装备和维多利亚牌可向维叙过渡。部署位不足时先保叙拉古人数和阻挡。",
+              null
+            ],
+            [
+              "12月4日作者对局到第12回合才拿到安洁莉娜。核心晚来时先保现有输出和阻挡，不把中期必须拿到她设为路线成立条件。",
+              null
+            ]
+          ],
+          "title": "离开二本",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六叙隐匿、真伤与恐惧",
+          "key": [
+            "贝洛内",
+            "铃兰",
+            "荒芜拉普兰德"
+          ],
+          "levelUp": "有五阶输出先成六叙，够买六阶再升级。",
+          "need": [
+            [
+              "叙拉古",
+              6
+            ]
+          ],
+          "ops": [
+            "贝洛内",
+            "铃兰",
+            "荒芜拉普兰德",
+            "斥罪",
+            "安洁莉娜",
+            "忍冬",
+            "拉普兰德",
+            "伺夜",
+            "复奏",
+            "奥斯塔"
+          ],
+          "pivot": "高阶没来先留带装输出与阻挡。",
+          "tips": [
+            [
+              "作者示例让贝洛内带一技能。六名不同叙拉古上场后，普通六叙在隐匿及脱离隐匿后的一段时间能按攻击次数触发真伤与恐惧。",
+              null
+            ],
+            [
+              "已有能守路的五阶输出就先成六叙；六阶荒芜拉普兰德出现再接。谢叙或维叙按已到手的牌补，避免为了副阵营卖掉唯一前排。",
+              null
+            ],
+            [
+              "隐藏械战前重新检查召唤车的接敌点和主力站位。作者12月4日对局因未及调整，荒芜拉普兰德、铃兰、伺夜被召唤车击倒。",
+              null
+            ]
+          ],
+          "title": "终局",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "团伙行动",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "用贾维的团伙行动在二本把主动刷新转成本家牌。优先用奥斯塔送的免费刷新，复奏参与叠层；随后看本局已有牌往谢叙或维叙过渡。",
+      "tag": "更新后攻略与完整对局",
+      "up": "柠檬味の小小猪（社区攻略）／卫戍助手（阶段提示）",
+      "verdict": "柠檬味の小小猪于12月3日21:35发布二本流攻略，简介附四局完整录像。作者的12.2后合集列有贾维队单人N20与多人终极、谢叙和维叙。贝洛内一技能有实战示例；以下拿牌取舍和停本条件按本版特质整理。 12月4日8:30作者补发发育偏差局，12回合才获得安洁莉娜；隐藏械的召唤车导致主力阵亡，支持补充晚来核心与首领站位应对。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-08",
+      "evidenceLevel": "更新后作者新教学与多局复盘／阶段机制推演",
+      "evidenceNote": "12月8日22:04柠檬味の小小猪发布铃兰叙拉古新一图流，公开简介明确推荐先熟悉贾维二本叙，指出精准奥术荒芜拉普兰德分支比迅捷分支难成型。作者同日四人终极维叙录像复盘明确策略优先给忍冬叠迅捷，而非为凑六维给缪尔赛思；另有隐藏茧因贝洛内接敌位置错误而惜败的反例。保留12月4日四人终极铳加隐藏茧单局说明。已核对原作者、发布时间、公开简介与合集，未逐帧观看；没有建立全模式胜率，未将这几局多人结果推广为单人保证。",
+      "final": [
+        [
+          "叙拉古",
+          6
+        ]
+      ],
+      "id": "siracusa-suzuran-two-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "铃兰二本叙 · 获得时再触发",
+      "pact": "叙拉古",
+      "requiredStrategies": [
+        "御守之力"
+      ],
+      "reviewedAt": "2026-12-11",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "原作者公开view接口核对作者、发布时间、简介和合集；12月8日教学copyright=1。本次未完整播放或逐帧观看，增量提示仅采用作者明确写出的取舍与反例。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1HtC8zUEfW/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1HtC8zUEfW/",
+        "https://www.bilibili.com/video/BV19skoz6EwF/",
+        "https://www.bilibili.com/video/BV1vRkXzeEEo/",
+        "https://www.bilibili.com/video/BV1erkyz3EBB/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "二本保三叙，按到手获得时特质使用策略",
+          "key": [
+            "奥斯塔",
+            "复奏",
+            "拉普兰德"
+          ],
+          "levelUp": "买牌和守线资金够用时再升，按实际策略可用状态使用。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "复奏",
+            "奥斯塔",
+            "哈洛德",
+            "角峰",
+            "雪猎"
+          ],
+          "pivot": "没有获得时目标先保现有战力，等待合适目标。",
+          "tips": [
+            [
+              "御守之力可重新触发一名己方干员的获得时特质。手里有奥斯塔可补免费刷新；雪猎可给谢拉格和精准叠层。策略收益按所选目标的获得时特质计算。",
+              null
+            ]
+          ],
+          "title": "二本起手",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "补前排和分支，避免空刷",
+          "key": [
+            "忍冬",
+            "斥罪",
+            "安洁莉娜"
+          ],
+          "levelUp": "三叙稳住、升完能买关键位再升。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "哈洛德",
+            "极光",
+            "凯瑟琳",
+            "涤火杰西卡",
+            "奥斯塔",
+            "耶拉",
+            "雪猎"
+          ],
+          "pivot": "谢牌多补控制；现有装备和维牌多转维叙。",
+          "tips": [
+            [
+              "忍冬的获得时特质可叠本家，耶拉的获得时特质可给不融冰。重复触发以当前持有对象为准，投资人需先激活才改变获得时触发次数。",
+              null
+            ],
+            [
+              "作者12月4日对局虽然早有精锐雪猎，但铃兰、调和与耶拉迟迟不来。保留补位空间，先用已持有的精准或迅捷干员守路。",
+              null
+            ],
+            [
+              "作者12月8日新一图流推荐先学贾维二本叙，熟练后再玩铃兰。铃兰也可走精准奥术荒芜拉普兰德主C，但作者认为比迅捷分支更难成型，不因高上限强行转阵。",
+              null
+            ]
+          ],
+          "title": "离开二本",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六叙隐匿、真伤与恐惧",
+          "key": [
+            "贝洛内",
+            "铃兰",
+            "荒芜拉普兰德"
+          ],
+          "levelUp": "有五阶输出先成六叙，够买六阶再升级。",
+          "need": [
+            [
+              "叙拉古",
+              6
+            ]
+          ],
+          "ops": [
+            "贝洛内",
+            "铃兰",
+            "荒芜拉普兰德",
+            "斥罪",
+            "安洁莉娜",
+            "忍冬",
+            "拉普兰德",
+            "伺夜",
+            "复奏",
+            "奥斯塔"
+          ],
+          "pivot": "高阶没来先留带装输出与阻挡。",
+          "tips": [
+            [
+              "六叙与实际副盟约成型后再补高阶。铃兰本体进入休整期触发身前两格其他干员的获得时效果，需逐格核对目标。",
+              null
+            ],
+            [
+              "该来源为四人终极铳加隐藏茧的一局完整录像；作者说明最终副盟约仅三精准、二迅捷。该局结果没有建立全模式胜率。",
+              null
+            ],
+            [
+              "在贝洛内、斥罪主输出的迅捷分支，作者12月8日四人终极维叙复盘认为应把策略给忍冬继续叠迅捷，而非给缪尔赛思凑六维；该局有队友赠送贝洛内和荒芜拉普兰德，不能视作独立稳定成型保证。",
+              null
+            ],
+            [
+              "隐藏首领开战前核对短手主C的实际射程和目标位置。作者另一局四人终极在隐藏茧战把贝洛内摆到无法输出的位置而惜败；隐匿地板与首领前方障碍可能影响接敌，不能只看层数。",
+              null
+            ]
+          ],
+          "title": "终局",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "御守之力",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "御守之力选已到手的获得时干员再触发特质，二本保本家。先熟悉贾维二本叙再练铃兰；以迅捷贝洛内、斥罪为较易成型的分支，按实有雪猎、忍冬或耶拉决定叠层和装备。",
+      "tag": "更新后作者新教学与多局复盘／阶段机制推演",
+      "up": "柠檬味の小小猪（更新后教学与复盘）／卫戍助手（阶段提示）",
+      "verdict": "12月8日22:04柠檬味の小小猪发布铃兰叙拉古新一图流，公开简介明确推荐先熟悉贾维二本叙，指出精准奥术荒芜拉普兰德分支比迅捷分支难成型。作者同日四人终极维叙录像复盘明确策略优先给忍冬叠迅捷，而非为凑六维给缪尔赛思；另有隐藏茧因贝洛内接敌位置错误而惜败的反例。保留12月4日四人终极铳加隐藏茧单局说明。已核对原作者、发布时间、公开简介与合集，未逐帧观看；没有建立全模式胜率，未将这几局多人结果推广为单人保证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演／有终局展示",
+      "evidenceNote": "12月3日自闭的正义人附有莫菲丝维多利亚N18灵巧迅捷、N19灵巧奥术、N20复奏精灵奥三个实战分P。另有玩家发布了八维终局。本文铺装顺序按本版特质编排。",
+      "excludedStrategies": [
+        "自发制造"
+      ],
+      "final": [
+        [
+          "维多利亚",
+          6
+        ]
+      ],
+      "id": "victoria-forge-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "维多利亚 · 铺装升锤",
+      "pact": "维多利亚",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1FkkzzKEy7/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1FkkzzKEy7/",
+        "https://www.bilibili.com/video/BV1GskCzPEou/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "开三维并让输出手带装",
+          "key": [
+            "慕斯",
+            "哈洛德"
+          ],
+          "levelUp": "升二本后留钱买第二、第三名本家。",
+          "need": [
+            [
+              "维多利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "慕斯",
+            "哈洛德",
+            "Miss.Christine"
+          ],
+          "pivot": "没装备或缺阻挡，先保前排。",
+          "tips": [
+            [
+              "先买能守住正面的牌。二本有三名不同本家再一起上，慕斯在休整期结束后叠层。三人效果只加强带装备的本家。",
+              null
+            ],
+            [
+              "先给实际出伤的干员装备。只来重复牌或还缺阻挡时，资金优先补战场缺口。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "拿重锤，增加带装人数",
+          "key": [
+            "凯瑟琳",
+            "涤火杰西卡",
+            "白铁"
+          ],
+          "levelUp": "战线稳、升完能买凯瑟琳或四阶核心再升。",
+          "need": [
+            [
+              "维多利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "凯瑟琳",
+            "水灯心",
+            "涤火杰西卡",
+            "白铁",
+            "哈洛德",
+            "慕斯"
+          ],
+          "pivot": "缺装又漏怪时停本，补输出或治疗。",
+          "tips": [
+            [
+              "三本凯瑟琳到手给锤。战线稳且升完仍有资金买牌再上四本；涤火杰西卡在休整期结束按场上带装备的干员人数叠层。",
+              null
+            ],
+            [
+              "让白铁自己携装，他在进入休整期时进阶这件装备。缺装又连续漏怪时，停在当前本先补输出与恢复。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六人吃装备攻击加成",
+          "key": [
+            "涤火杰西卡",
+            "维娜·维多利亚"
+          ],
+          "levelUp": "五本已稳且有买牌钱，再上六本找酒神。",
+          "need": [
+            [
+              "维多利亚",
+              6
+            ]
+          ],
+          "ops": [
+            "慕斯",
+            "哈洛德",
+            "凯瑟琳",
+            "涤火杰西卡",
+            "白铁",
+            "维娜·维多利亚",
+            "水灯心",
+            "烛煌",
+            "酒神"
+          ],
+          "pivot": "六维挤掉唯一守路位，先用三维。",
+          "tips": [
+            [
+              "有六个部署位和六名不同本家再换下过渡牌。维娜按场上本家的不同等阶叠层，挑不同等阶时优先保住前排与输出。",
+              null
+            ],
+            [
+              "普通六维每件普通装备加40%攻击，进阶装备加80%。缺装可在六本找酒神；撤掉唯一能守路的干员才能凑六时，先打三维。",
+              null
+            ],
+            [
+              "有自选莫菲丝时她可计入维多利亚；她不在预设商店，手里没有就用本家候选，不花资金刷她。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "慕斯、哈洛德和 Miss.Christine 可以在二本开三维。先给输出手装备，四本用涤火杰西卡按装备持有人数叠层，再让白铁进阶装备。",
+      "tag": "本版机制推演／有终局展示",
+      "up": "卫戍助手",
+      "verdict": "12月3日自闭的正义人附有莫菲丝维多利亚N18灵巧迅捷、N19灵巧奥术、N20复奏精灵奥三个实战分P。另有玩家发布了八维终局。本文铺装顺序按本版特质编排。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "猎人战法"
+      ],
+      "final": [
+        [
+          "阿戈尔",
+          6
+        ]
+      ],
+      "id": "egir-spacing-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "阿戈尔 · 吞噬站位与复活",
+      "pact": "阿戈尔",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "留两名本家并守路",
+          "key": [
+            "幽灵鲨",
+            "安哲拉"
+          ],
+          "levelUp": "能守住且留得出买第三人的钱，再上三本。",
+          "need": [],
+          "ops": [
+            "幽灵鲨",
+            "安哲拉"
+          ],
+          "pivot": "二本缺恢复或对空就借其他盟约补位。",
+          "tips": [
+            [
+              "一二本普通商店只有幽灵鲨和安哲拉两名本家。两人可以过渡，第三个位置先补能阻挡、治疗或对空的牌。",
+              null
+            ],
+            [
+              "能守住当前波、升本后还有钱拿第三人才上三本，避免为重复牌耗尽资金。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "开三阿戈尔并校正吞噬位置",
+          "key": [
+            "斯卡蒂",
+            "深巡"
+          ],
+          "levelUp": "三阿戈尔能守路再上四本。",
+          "need": [
+            [
+              "阿戈尔",
+              3
+            ]
+          ],
+          "ops": [
+            "幽灵鲨",
+            "安哲拉",
+            "斯卡蒂",
+            "深巡",
+            "归溟幽灵鲨",
+            "水月"
+          ],
+          "pivot": "关键奶或对空会被吞，先移出身前格。",
+          "tips": [
+            [
+              "深巡或斯卡蒂到手即可补出三名不同本家。开战时吞噬检查身前一格，避开关键奶、唯一对空或封路干员。",
+              null
+            ],
+            [
+              "多个吞噬手相邻时注意靠左、靠上的优先顺序。能挡住主路再考虑四本的归溟幽灵鲨或水月，漏怪时先补防线。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "保留防线并开六人复活",
+          "key": [
+            "歌蕾蒂娅",
+            "乌尔比安"
+          ],
+          "levelUp": "五本先稳前排，六阶能改善防线再升级。",
+          "need": [
+            [
+              "阿戈尔",
+              6
+            ]
+          ],
+          "ops": [
+            "幽灵鲨",
+            "安哲拉",
+            "斯卡蒂",
+            "深巡",
+            "水月",
+            "归溟幽灵鲨",
+            "歌蕾蒂娅",
+            "乌尔比安",
+            "浊心斯卡蒂"
+          ],
+          "pivot": "六人站位会吞掉关键卡，保留三人。",
+          "tips": [
+            [
+              "歌蕾蒂娅在进入休整期时检查同一行三人，能补低阶本家。乌尔比安贴近主战干员部署，让加攻覆盖周围四格。",
+              null
+            ],
+            [
+              "普通六人效果给前3名首次倒下的阿戈尔复活。凑六会丢对空或使关键卡被吞时，先留三人和完整防线。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "二本先用幽灵鲨、安哲拉守路，三本补第三名。开战前逐格检查身前一格，给吞噬手留合适的对象，保住治疗和对空位置。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "final": [
+        [
+          "莱塔尼亚",
+          6
+        ]
+      ],
+      "id": "leithanien-killzone-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "莱塔尼亚 · 击倒叠层与召唤",
+      "pact": "莱塔尼亚",
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "三莱启动，留资金买前排",
+          "key": [
+            "地灵",
+            "折光"
+          ],
+          "levelUp": "二本凑三莱后，留足买前排的钱再升。",
+          "need": [
+            [
+              "莱塔尼亚",
+              3
+            ]
+          ],
+          "ops": [
+            "地灵",
+            "折光",
+            "复奏"
+          ],
+          "pivot": "前线站不住，先上能守路的牌。",
+          "tips": [
+            [
+              "二本三名本家都来时开三莱。地灵的范围罩住主要击倒点，折光在休整期结束叠层。",
+              null
+            ],
+            [
+              "复奏只在本回合首次主动刷新时给已激活盟约叠层，在整备区也有效。两张同名不凑人数，有购买或升本计划时先留资金。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "补阻挡，布置黑键与艾雅法拉",
+          "key": [
+            "车尔尼",
+            "黑键",
+            "艾雅法拉"
+          ],
+          "levelUp": "有稳定阻挡且能买四阶，再升四本。",
+          "need": [
+            [
+              "莱塔尼亚",
+              3
+            ]
+          ],
+          "ops": [
+            "车尔尼",
+            "卡涅利安",
+            "黑键",
+            "艾雅法拉",
+            "地灵",
+            "折光",
+            "复奏"
+          ],
+          "pivot": "没来黑键或艾雅法拉，先留三莱。",
+          "tips": [
+            [
+              "车尔尼补前排并带来小鼓。有稳定阻挡、升后还能拿牌时上四本；黑键覆盖集中击倒的路段，普通卡每回合最多叠14层。",
+              null
+            ],
+            [
+              "艾雅法拉吃盟约层数。只来其中一张可继续用三莱过渡，避免为一张高阶牌连续付费刷新。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六人召唤，兼顾持续恢复",
+          "key": [
+            "纯烬艾雅法拉",
+            "黑键"
+          ],
+          "levelUp": "五本恢复和输出都足，再考虑六本补锏。",
+          "need": [
+            [
+              "莱塔尼亚",
+              6
+            ]
+          ],
+          "ops": [
+            "车尔尼",
+            "黑键",
+            "艾雅法拉",
+            "纯烬艾雅法拉",
+            "薇薇安娜",
+            "锏",
+            "折光",
+            "复奏",
+            "地灵"
+          ],
+          "pivot": "面对单个强敌，优先补对单和阻挡。",
+          "tips": [
+            [
+              "五本纯烬艾雅法拉兼顾恢复和击倒叠层，覆盖易发生击倒的位置。薇薇安娜能提高其他同盟约干员战斗期的叠层上限。",
+              null
+            ],
+            [
+              "六名不同本家在场后，击倒召唤有概率变为乐部，召唤上限变为20。打单个强敌时可用的击倒更少，先保证阻挡和对单输出。",
+              null
+            ],
+            [
+              "六莱的召唤物加成限定一个小节与一个乐部；其他干员召唤物不能按这条效果一并估算。先用击倒节奏建立召唤供给。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "二本用地灵、折光、复奏开三莱。中期让黑键覆盖击倒密集的路段，后期再从六人召唤和额外治疗中选择。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "更新后作者攻略",
+      "evidenceNote": "作者12月2日21:19的攻略明确说明低本输出、灵巧位、压力时补聚合、棘刺接奥术，以及可以停四本。普通商店五本才刷自然五阶，四本棘刺需靠晋升奖励或允许越阶的策略，均有随机性。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "伊比利亚",
+          6
+        ],
+        [
+          "灵巧",
+          2
+        ]
+      ],
+      "id": "iberia-agility-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "灵巧伊比利亚 · 四本棘刺",
+      "pact": "伊比利亚",
+      "requiredPacts": [
+        "伊比利亚",
+        "灵巧"
+      ],
+      "requiredStrategies": [],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1QUkvzyEfs/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1QUkvzyEfs/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "深靛和蓝毒打前期",
+          "key": [
+            "深靛",
+            "蓝毒"
+          ],
+          "levelUp": "牌来得慢先停低本，用蓝毒、深靛守线。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "深靛",
+            "蓝毒",
+            "瑰盐",
+            "卡达",
+            "云迹"
+          ],
+          "pivot": "漏怪时优先凑聚合或补前排。",
+          "tips": [
+            [
+              "二本深靛、蓝毒、瑰盐能凑三名不同本家。卡达或云迹可暂留，等拿到海沫等第二名灵巧后再计算灵巧人数。",
+              null
+            ],
+            [
+              "作者建议不熟练时优先雅拉的人才锁定，先稳定本家阵容；二重奏若尚未补齐灵巧或奥术，贪叠层可能失守。此为作者取舍，按已选策略继续本局。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "海沫接灵巧，四本补齐六伊",
+          "key": [
+            "海沫",
+            "蓝毒",
+            "温蒂"
+          ],
+          "levelUp": "四本守得住就停；三连可找棘刺，确实缺高阶再升。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "深靛",
+            "蓝毒",
+            "瑰盐",
+            "海沫",
+            "旅骨",
+            "温蒂",
+            "流明",
+            "卡达",
+            "云迹"
+          ],
+          "pivot": "高压时保聚合和阻挡，不为贪层卖治疗。",
+          "tips": [
+            [
+              "四本已有七名可见本家，从中选六人。海沫能连灵巧，瑰盐与流明能开聚合。已有治疗就把灵巧攻速范围留给实际输出。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "普通棘刺接奥术，按来牌决定是否上本",
+          "key": [
+            "棘刺",
+            "海沫",
+            "蓝毒"
+          ],
+          "levelUp": "四本已稳可以一直停留，确实需要高阶再升。",
+          "need": [
+            [
+              "伊比利亚",
+              6
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "深靛",
+            "蓝毒",
+            "瑰盐",
+            "海沫",
+            "旅骨",
+            "温蒂",
+            "流明",
+            "棘刺",
+            "卡达",
+            "佩佩",
+            "引星棘刺"
+          ],
+          "pivot": "有隐匿敌人时另补探隐，对空压力大先调整承伤位。",
+          "tips": [
+            [
+              "普通棘刺属于奥术，卡达能兼开灵巧与奥术。棘刺没来就让低本主力继续作战；若自愿改开迅捷，再考虑引星棘刺。",
+              null
+            ],
+            [
+              "灵巧提供的攻速靠干员位置覆盖；盟约法术流失不触发不融冰、灼燃重锤，也无法经碎铳之簧传导给铳，装备触发与该敌应对需另配。",
+              null
+            ],
+            [
+              "作者说明飞行出餐终端需要前置承伤位吸引火力，再由蓝毒和棘刺处理。放置前同时检查承伤位的治疗覆盖。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "深靛和蓝毒打前期。海沫接灵巧，四本补齐六伊。普通棘刺接奥术，按来牌决定是否上本。",
+      "tag": "更新后作者攻略",
+      "up": "清风常入梦（攻略）",
+      "verdict": "作者12月2日21:19的攻略明确说明低本输出、灵巧位、压力时补聚合、棘刺接奥术，以及可以停四本。普通商店五本才刷自然五阶，四本棘刺需靠晋升奖励或允许越阶的策略，均有随机性。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "更新后作者攻略／按规则补足阶段",
+      "evidenceNote": "12月3日13:57泡芙猎杀者发布新版大丑速本与兜底攻略。该来源支持玩法方向；这里的拿牌次序按本版机体、协防和实际装备整理，未把电话列为保底获取途径。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "协防干员",
+          2
+        ]
+      ],
+      "id": "robot-fast-tech-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "森蚺大丑 · 速本兜底",
+      "pact": "协防干员",
+      "requiredStrategies": [
+        "暴躁铁皮"
+      ],
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1rskkz5E7E/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1rskkz5E7E/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "保住开局赠送的铁皮，补协防",
+          "key": [
+            "镜匠",
+            "承曦格雷伊"
+          ],
+          "levelUp": "铁皮带装能守住且有买牌钱，就升本扩池。",
+          "need": [],
+          "ops": [
+            "镜匠",
+            "卡达",
+            "承曦格雷伊",
+            "云迹"
+          ],
+          "pivot": "铁皮丢失时不能按普通五阶从店里找回。",
+          "tips": [
+            [
+              "选森蚺的暴躁铁皮策略，首回合领特殊机体，它有四个普通装备位。镜匠也是协防干员，二本电话已不能保证给铁皮副本。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "有装备就提升即战力，再向上升",
+          "key": [
+            "承曦格雷伊",
+            "白铁"
+          ],
+          "levelUp": "已能处理主路、升后买得起牌才速本。",
+          "need": [
+            [
+              "协防干员",
+              2
+            ]
+          ],
+          "ops": [
+            "镜匠",
+            "承曦格雷伊",
+            "云迹",
+            "空弦",
+            "凯瑟琳",
+            "白铁"
+          ],
+          "pivot": "缺输出或恢复时先补，不为铁皮精锐倾家刷新。",
+          "tips": [
+            [
+              "承曦格雷伊到手会随机送一件装备，买前检查铁皮现有装备和缺口。白铁只能进阶他自己携带的装备。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "依实际装备和敌人安排兜底位",
+          "key": [
+            "白铁",
+            "镜匠"
+          ],
+          "levelUp": "能守路才上五、六本补高阶装备来源。",
+          "need": [
+            [
+              "协防干员",
+              2
+            ]
+          ],
+          "ops": [
+            "镜匠",
+            "承曦格雷伊",
+            "空弦",
+            "白铁",
+            "凯瑟琳",
+            "佩佩",
+            "酒神"
+          ],
+          "pivot": "装备和辅助不匹配时改用当局成型输出，别追旧版固定镜数。",
+          "tips": [
+            [
+              "铁皮和另一名协防干员可以开二协防。让铁皮覆盖队伍容易漏怪的路口，看本局实际装备补输出或生存。普通机体四格，精锐扩格属于条件收益。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "暴躁铁皮",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "保住开局赠送的铁皮，补协防。有装备就提升即战力，再向上升。依实际装备和敌人安排兜底位。",
+      "tag": "更新后作者攻略／按规则补足阶段",
+      "up": "泡芙猎杀者（攻略）／卫戍助手（阶段提示）",
+      "verdict": "12月3日13:57泡芙猎杀者发布新版大丑速本与兜底攻略。该来源支持玩法方向；这里的拿牌次序按本版机体、协防和实际装备整理，未把电话列为保底获取途径。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "更新后作者攻略",
+      "evidenceNote": "12月3日12:48的终极模拟攻略使用复奏一本流转四合院。站位原理参考白哲pure的11月22日说明，叠层、策略血量和触发条件按12月2日配置重算。这里只列佩佩分支。",
+      "excludedModes": [
+        "mode_single_funny"
+      ],
+      "excludedStrategies": [],
+      "final": [
+        [
+          "灵巧",
+          2
+        ]
+      ],
+      "id": "duet-courtyard-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "复奏一本流 · 佩佩四合院",
+      "pact": "灵巧",
+      "requiredStrategies": [
+        "二重奏"
+      ],
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1sYkzzGEKE/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1sYkzzGEKE/",
+        "https://www.bilibili.com/video/BV1jRyGzFEqU/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "一本收对子，按回合拿晋升奖励",
+          "key": [
+            "镜匠",
+            "卡达"
+          ],
+          "levelUp": "有保血牌和可合对子时可留一本，不固定升本回合。",
+          "need": [],
+          "ops": [
+            "镜匠",
+            "卡达",
+            "霜叶",
+            "陨星",
+            "星极",
+            "渡桥"
+          ],
+          "pivot": "复奏初始生命18；连续漏怪就先买战力。",
+          "tips": [
+            [
+              "二重奏每回合首次晋升精锐才额外发一次奖励。一本先收能买得起的对子；合成后再看晋升奖励实际开出的牌。一本的晋升奖励可以拿到二阶渡桥或星极。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "开远见供经济，随后补灵巧",
+          "key": [
+            "空弦",
+            "渡桥",
+            "云迹"
+          ],
+          "levelUp": "稳住后利用三连找高一阶组件，有购买余量再升。",
+          "need": [
+            [
+              "远见",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "渡桥",
+            "空弦",
+            "云迹",
+            "卡达",
+            "海沫",
+            "旅骨",
+            "承曦格雷伊"
+          ],
+          "pivot": "副盟约开不出时先用现有主力过渡。",
+          "tips": [
+            [
+              "渡桥和空弦同属远见，朝向按各自的身前一格摆；灵巧另需两名不同成员。主动合成时看当回合策略奖励是否已用。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "围住叠层位，逐一核对特质覆盖",
+          "key": [
+            "佩佩",
+            "凛御银灰",
+            "Mon3tr"
+          ],
+          "levelUp": "叠层组件不齐先用五本战力，不强追六阶。",
+          "need": [
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "佩佩",
+            "凛御银灰",
+            "薇薇安娜",
+            "阿米娅",
+            "Mon3tr",
+            "空弦",
+            "旅骨"
+          ],
+          "pivot": "缺控制或站位受限时拆开辅助位，优先守路。",
+          "tips": [
+            [
+              "已有佩佩时，用眩晕或沉睡触发她的特质；凛御银灰朝向同属灵巧的叠层位，Mon3tr用周围八格覆盖。目标盟约必须已经激活，转职须核对实际装备。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "二重奏",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "一本收对子，按回合拿晋升奖励。开远见供经济，随后补灵巧。围住叠层位，逐一核对特质覆盖。",
+      "tag": "更新后作者攻略",
+      "up": "深糖幻梦QAQ／白哲pure",
+      "verdict": "12月3日12:48的终极模拟攻略使用复奏一本流转四合院。站位原理参考白哲pure的11月22日说明，叠层、策略血量和触发条件按12月2日配置重算。这里只列佩佩分支。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "不融信念"
+      ],
+      "final": [
+        [
+          "谢拉格",
+          6
+        ]
+      ],
+      "id": "kjerag-wind-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "谢拉格 · 寒风冻结",
+      "pact": "谢拉格",
+      "requiredStrategies": [],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "角峰打底，二本三谢",
+          "key": [
+            "角峰",
+            "哈洛德"
+          ],
+          "levelUp": "升二本后能买到不同本家时再升。",
+          "need": [
+            [
+              "谢拉格",
+              3
+            ]
+          ],
+          "ops": [
+            "角峰",
+            "雪猎",
+            "哈洛德"
+          ],
+          "pivot": "只来重复牌，先用外援补阻挡和恢复。",
+          "tips": [
+            [
+              "角峰按获得次数提高后续叠层；雪猎和哈洛德的获得效果也能积层。二本同时部署三名不同本家即开三谢。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "让极光覆盖主路，按来牌补控制",
+          "key": [
+            "极光",
+            "初雪",
+            "灵知"
+          ],
+          "levelUp": "三谢守得住、升级后能买新位，再上四本。",
+          "need": [
+            [
+              "谢拉格",
+              3
+            ]
+          ],
+          "ops": [
+            "极光",
+            "耶拉",
+            "初雪",
+            "灵知",
+            "角峰",
+            "哈洛德",
+            "雪猎"
+          ],
+          "pivot": "冻不住的敌人要靠输出和阻挡，不为控场拆防线。",
+          "tips": [
+            [
+              "极光第一次伤到每个目标时使其寒冷。初雪靠范围内的冻结叠层，优先让控制范围和输出覆盖同一路口。",
+              null
+            ],
+            [
+              "寒风有25秒间隔，前段接敌仍需成员自身的寒冷、冻结与阻挡。每累计100层可领不融冰，再按现有装备安排控制覆盖。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六名不同谢拉格展开全场寒风",
+          "key": [
+            "圣聆初雪",
+            "凛御银灰"
+          ],
+          "levelUp": "五本先补六个不同上场位，有余力再上六本。",
+          "need": [
+            [
+              "谢拉格",
+              6
+            ]
+          ],
+          "ops": [
+            "角峰",
+            "初雪",
+            "极光",
+            "耶拉",
+            "灵知",
+            "圣聆初雪",
+            "凛御银灰",
+            "哈洛德"
+          ],
+          "pivot": "凑六会漏路时保留三人和现有主力。",
+          "tips": [
+            [
+              "常规六人每25秒吹一次全场寒风。把圣聆初雪的范围对准容易冻结的位置；凛御银灰前方放能持续叠层的成员。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "角峰打底，二本三谢。让极光覆盖主路，按来牌补控制。六名不同谢拉格展开全场寒风。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedModes": [
+        "mode_single_funny"
+      ],
+      "excludedStrategies": [],
+      "final": [
+        [
+          "谢拉格",
+          6
+        ]
+      ],
+      "id": "kjerag-mountain-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "耶拉谢拉格 · 不眠雪山",
+      "pact": "谢拉格",
+      "requiredStrategies": [
+        "不融信念"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "角峰打底，二本三谢",
+          "key": [
+            "角峰",
+            "哈洛德"
+          ],
+          "levelUp": "升二本后能买到不同本家时再升。",
+          "need": [
+            [
+              "谢拉格",
+              3
+            ]
+          ],
+          "ops": [
+            "角峰",
+            "雪猎",
+            "哈洛德"
+          ],
+          "pivot": "只来重复牌，先用外援补阻挡和恢复。",
+          "tips": [
+            [
+              "角峰按获得次数提高后续叠层；雪猎和哈洛德的获得效果也能积层。二本同时部署三名不同本家即开三谢。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "领取策略赠送的耶拉，补足不同成员",
+          "key": [
+            "耶拉",
+            "灵知"
+          ],
+          "levelUp": "领到耶拉后优先补不同本家，稳血再上四本。",
+          "need": [
+            [
+              "谢拉格",
+              3
+            ]
+          ],
+          "ops": [
+            "耶拉",
+            "极光",
+            "初雪",
+            "灵知",
+            "哈洛德",
+            "雪猎",
+            "角峰"
+          ],
+          "pivot": "拿到耶拉不等于已开雪山，缺人数时按三谢守。",
+          "tips": [
+            [
+              "第4、7、10、13回合进入休整期各得一名耶拉。重复耶拉不会增加六人条件；灵知令下次刷新至少出现一名谢拉格。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "上齐六名，以不眠雪山接敌",
+          "key": [
+            "耶拉",
+            "圣聆初雪"
+          ],
+          "levelUp": "五本能成六人时先成型，再为六阶升级。",
+          "need": [
+            [
+              "谢拉格",
+              6
+            ]
+          ],
+          "ops": [
+            "角峰",
+            "初雪",
+            "极光",
+            "耶拉",
+            "灵知",
+            "圣聆初雪",
+            "凛御银灰",
+            "哈洛德"
+          ],
+          "pivot": "雪山未触发先查策略和不同上场人数。",
+          "tips": [
+            [
+              "选中不融信念时，六谢开战召唤不眠雪山，层数提高其攻血。它取代常规六人寒风，控制需求由极光等成员补。",
+              null
+            ],
+            [
+              "六谢在开战时检查召唤条件，先排齐人数再准备；不融信念换掉寒风后，控制覆盖仍须由干员或装备提供。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "不融信念",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "角峰打底，二本三谢。领取策略赠送的耶拉，补足不同成员。上齐六名，以不眠雪山接敌。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "沙洲梦魇"
+      ],
+      "final": [
+        [
+          "萨尔贡",
+          6
+        ]
+      ],
+      "id": "sargon-sand-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "萨尔贡 · 技能流沙",
+      "pact": "萨尔贡",
+      "requiredStrategies": [],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "二本三萨，先能开出技能",
+          "key": [
+            "泡泡",
+            "莎草"
+          ],
+          "levelUp": "三萨和防线都稳，再带买牌钱升三本。",
+          "need": [
+            [
+              "萨尔贡",
+              3
+            ]
+          ],
+          "ops": [
+            "艾丝黛尔",
+            "泡泡",
+            "莎草"
+          ],
+          "pivot": "两张相同本家补不了三人，先拿能守路的牌。",
+          "tips": [
+            [
+              "三名不同本家开盟约，艾丝黛尔和泡泡用开技能叠层；莎草站在需要技力的干员后方。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "补开技频率和主路覆盖",
+          "key": [
+            "森蚺",
+            "异客",
+            "莎草"
+          ],
+          "levelUp": "升完还能买四阶核心时再离开三本。",
+          "need": [
+            [
+              "萨尔贡",
+              3
+            ]
+          ],
+          "ops": [
+            "卡涅利安",
+            "至简",
+            "森蚺",
+            "异客",
+            "泡泡",
+            "莎草",
+            "艾丝黛尔"
+          ],
+          "pivot": "只来高费牌且挡不住时，优先前排与治疗。",
+          "tips": [
+            [
+              "至简便宜可补人数。森蚺部署能叠激活盟约；异客进入休整期可给道具。前排弱先森蚺，能守时再补法伤。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六萨流沙覆盖主要交战区",
+          "key": [
+            "鸿雪",
+            "异客"
+          ],
+          "levelUp": "可在五本开六萨就先开，再追六阶真言。",
+          "need": [
+            [
+              "萨尔贡",
+              6
+            ]
+          ],
+          "ops": [
+            "泡泡",
+            "莎草",
+            "森蚺",
+            "异客",
+            "卡涅利安",
+            "鸿雪",
+            "佩佩",
+            "真言"
+          ],
+          "pivot": "敌人快离开流沙时先改站位或补阻挡。",
+          "tips": [
+            [
+              "六人后本家开技制造流沙；萨尔贡干员技能持续期间，其攻击范围内的流沙有额外每秒法伤。把技能范围朝向敌人停留的路段。",
+              null
+            ],
+            [
+              "流沙属于环境法术伤害，安排范围覆盖和敌人停留时间，别把它当作持装干员命中来规划装备触发。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "二本三萨，先能开出技能。补开技频率和主路覆盖。六萨流沙覆盖主要交战区。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "量体裁衣"
+      ],
+      "final": [
+        [
+          "叙拉古",
+          6
+        ]
+      ],
+      "id": "siracusa-fear-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "叙拉古 · 隐匿真伤",
+      "pact": "叙拉古",
+      "requiredStrategies": [],
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "二本开三叙，拿免费刷新",
+          "key": [
+            "拉普兰德",
+            "奥斯塔"
+          ],
+          "levelUp": "先凑三名，升本仍可买牌再离开二本。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "复奏",
+            "奥斯塔"
+          ],
+          "pivot": "缺第三名时先补守路牌，不硬刷。",
+          "tips": [
+            [
+              "拉普兰德获得时叠层，奥斯塔提供免费刷新。复奏可在整备区叠层，但若要计入三人，需要上场。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "忍冬获得叠层，安洁莉娜配合刷新",
+          "key": [
+            "忍冬",
+            "斥罪",
+            "安洁莉娜"
+          ],
+          "levelUp": "前排稳定且升完能补四阶再升。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "复奏",
+            "奥斯塔",
+            "拉普兰德"
+          ],
+          "pivot": "被高压波打穿时先买阻挡或恢复。",
+          "tips": [
+            [
+              "忍冬获得时给自身盟约加层；若缺阻挡先斥罪。安洁莉娜按本轮刷新次数结算，免费刷新优先。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六叙利用隐匿、真伤与恐惧",
+          "key": [
+            "贝洛内",
+            "铃兰"
+          ],
+          "levelUp": "五本先补六人和输出，有余力才找六阶。",
+          "need": [
+            [
+              "叙拉古",
+              6
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "铃兰",
+            "贝洛内",
+            "荒芜拉普兰德"
+          ],
+          "pivot": "六人缺口大就保三叙与现有主力。",
+          "tips": [
+            [
+              "六名不同本家上场后，部署获得隐匿，在隐匿及结束后10秒内每击有3%概率触发额外真伤和恐惧。攻速和攻击覆盖影响触发机会。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "二本开三叙，拿免费刷新。忍冬获得叠层，安洁莉娜配合刷新。六叙利用隐匿、真伤与恐惧。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedModes": [
+        "mode_single_funny"
+      ],
+      "excludedStrategies": [],
+      "final": [
+        [
+          "叙拉古",
+          6
+        ]
+      ],
+      "id": "siracusa-tailor-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "裁度叙拉古 · 双异常真伤",
+      "pact": "叙拉古",
+      "requiredStrategies": [
+        "量体裁衣"
+      ],
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "二本开三叙，拿免费刷新",
+          "key": [
+            "拉普兰德",
+            "奥斯塔"
+          ],
+          "levelUp": "先凑三名，升本仍可买牌再离开二本。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "复奏",
+            "奥斯塔"
+          ],
+          "pivot": "缺第三名时先补守路牌，不硬刷。",
+          "tips": [
+            [
+              "拉普兰德获得时叠层，奥斯塔提供免费刷新。复奏可在整备区叠层，但若要计入三人，需要上场。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "忍冬获得叠层，安洁莉娜配合刷新",
+          "key": [
+            "忍冬",
+            "斥罪",
+            "安洁莉娜"
+          ],
+          "levelUp": "前排稳定且升完能补四阶再升。",
+          "need": [
+            [
+              "叙拉古",
+              3
+            ]
+          ],
+          "ops": [
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "复奏",
+            "奥斯塔",
+            "拉普兰德"
+          ],
+          "pivot": "被高压波打穿时先买阻挡或恢复。",
+          "tips": [
+            [
+              "忍冬获得时给自身盟约加层；若缺阻挡先斥罪。安洁莉娜按本轮刷新次数结算，免费刷新优先。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六叙连续攻击，触发双异常范围真伤",
+          "key": [
+            "贝洛内",
+            "荒芜拉普兰德"
+          ],
+          "levelUp": "有六名不同本家先成型，不强等六阶。",
+          "need": [
+            [
+              "叙拉古",
+              6
+            ]
+          ],
+          "ops": [
+            "拉普兰德",
+            "忍冬",
+            "伺夜",
+            "斥罪",
+            "安洁莉娜",
+            "铃兰",
+            "贝洛内",
+            "荒芜拉普兰德"
+          ],
+          "pivot": "不能稳定叠双异常时补持续输出；极速禁用该策略。",
+          "tips": [
+            [
+              "裁度的量体裁衣替换六人效果，攻击以65%概率附加随机异常；同一目标同时有两种以上异常，才对它与周围造成持续真伤。每回合首次主动刷新返1资金。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "量体裁衣",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "二本开三叙，拿免费刷新。忍冬获得叠层，安洁莉娜配合刷新。六叙连续攻击，触发双异常范围真伤。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "黑白相易"
+      ],
+      "final": [
+        [
+          "炎",
+          6
+        ]
+      ],
+      "id": "yan-element-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "炎 · 六炎元素爆发",
+      "pact": "炎",
+      "requiredStrategies": [],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "拜松和截云开局，先保前排",
+          "key": [
+            "拜松",
+            "截云"
+          ],
+          "levelUp": "能守住、升后有资金接第三名炎时上三本。",
+          "need": [],
+          "ops": [
+            "拜松",
+            "截云"
+          ],
+          "pivot": "二本缺第三名属正常，用外援守路。",
+          "tips": [
+            [
+              "普通一二本只有拜松和截云两名炎。拜松获得时给炎和坚守加层，截云按当时调度中心等级加层。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "诗怀雅或风絮开三炎，四本换输出",
+          "key": [
+            "风絮",
+            "诗怀雅",
+            "余"
+          ],
+          "levelUp": "三本已有三炎和稳定前排，再上四本。",
+          "need": [
+            [
+              "炎",
+              3
+            ]
+          ],
+          "ops": [
+            "风絮",
+            "诗怀雅",
+            "余",
+            "仇白",
+            "拜松",
+            "截云"
+          ],
+          "pivot": "先补守线，自然来牌叠层，避免空刷。",
+          "tips": [
+            [
+              "诗怀雅获得时给盟约之币。风絮在休整期结束按本轮获得人数给已激活盟约叠层。余的覆盖区适合拦截会发生元素爆发的敌人。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六炎打元素，按战线选六阶",
+          "key": [
+            "余",
+            "烛煌",
+            "夕"
+          ],
+          "levelUp": "先确保能部署六名不同本家，再考虑六本。",
+          "need": [
+            [
+              "炎",
+              6
+            ]
+          ],
+          "ops": [
+            "拜松",
+            "截云",
+            "风絮",
+            "诗怀雅",
+            "余",
+            "仇白",
+            "黍",
+            "老鲤",
+            "烛煌",
+            "夕"
+          ],
+          "pivot": "撤掉治疗会漏怪，就暂缓凑六。",
+          "tips": [
+            [
+              "默认六人每次攻击追加随机元素损伤。余、烛煌罩住实际发生爆发的位置；老鲤可留整备区赚下轮资金，凑六人数时必须上场。",
+              null
+            ],
+            [
+              "六炎的额外伤害走元素积累；加快损伤恢复会改变爆发频率。按敌人停留时间配持续攻击，不能把恢复加速当成一次爆发伤害加成。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "拜松和截云开局，先保前排。诗怀雅或风絮开三炎，四本换输出。六炎打元素，按战线选六阶。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "伊比利亚",
+          6
+        ]
+      ],
+      "id": "iberia-voyage-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "mechanicReview": {
+        "scope": "机制与运营边界核对；未新增实机验收",
+        "sourceRevision": "oldid=456456",
+        "sourceUrl": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告"
+      },
+      "name": "引星棘刺 · 开局出航",
+      "pact": "伊比利亚",
+      "requiredStrategies": [
+        "出航时刻"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "开局可用出航补本家",
+          "key": [
+            "深靛",
+            "蓝毒",
+            "瑰盐"
+          ],
+          "levelUp": "二本可以开三伊，有购买余额再升。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "深靛",
+            "蓝毒",
+            "瑰盐"
+          ],
+          "pivot": "没钱买换出的牌时，先保留当轮战力。",
+          "tips": [
+            [
+              "出航时刻每次花1资金替换商店里一名干员，结果是不高于原牌等阶的伊比利亚，每轮最多两次。先留购买资金，再用不准备买的格子换牌。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "旅骨对位叠层，按局面换牌",
+          "key": [
+            "旅骨",
+            "温蒂",
+            "流明"
+          ],
+          "levelUp": "升本后仍有买牌与出航的费用再升。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ]
+          ],
+          "ops": [
+            "旅骨",
+            "海沫",
+            "温蒂",
+            "流明",
+            "深靛",
+            "蓝毒",
+            "瑰盐"
+          ],
+          "pivot": "缺阻挡或恢复时先补短板，再花钱换牌。",
+          "tips": [
+            [
+              "旅骨结算自身和前方干员已激活盟约的层数。海沫可养售价；挡不住优先温蒂，需要恢复就补流明。出航不能在特招界面使用。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六伊叠持续法伤，补高阶叠层",
+          "key": [
+            "棘刺",
+            "艾丽妮"
+          ],
+          "levelUp": "先成五本六人，有买六阶的预算才升。",
+          "need": [
+            [
+              "伊比利亚",
+              6
+            ]
+          ],
+          "ops": [
+            "深靛",
+            "蓝毒",
+            "瑰盐",
+            "旅骨",
+            "温蒂",
+            "流明",
+            "艾丽妮",
+            "棘刺",
+            "引星棘刺"
+          ],
+          "pivot": "局面吃紧就保留治疗，暂用三伊。",
+          "tips": [
+            [
+              "五阶棘刺按场上干员售价总和给已激活盟约叠层，普通每轮最多16层。六人效果加强持续法伤，并给减速与弹射机会。",
+              null
+            ],
+            [
+              "本家在场时盟约持续效果为法术流失，不能靠这部分伤害触发不融冰或灼燃重锤。遇假想敌：铳，另备可传导到本体的伤害。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "出航时刻",
+          "限定",
+          "选中此策略时启用路线"
+        ]
+      ],
+      "summary": "开局可用出航补本家。旅骨对位叠层，按局面换牌。六伊叠持续法伤，补高阶叠层。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制推演",
+      "evidenceNote": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。",
+      "excludedStrategies": [
+        "骑士团长"
+      ],
+      "final": [
+        [
+          "卡西米尔",
+          6
+        ]
+      ],
+      "id": "kazimierz-relief-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "卡西米尔 · 最右替补轮换",
+      "pact": "卡西米尔",
+      "requiredStrategies": [],
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://ak.hypergryph.com/news/6239",
+      "sourceUrls": [
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "野鬃、砾开局，留能封路的前排",
+          "key": [
+            "野鬃",
+            "砾"
+          ],
+          "levelUp": "升后能买第三名再上三本。",
+          "need": [],
+          "ops": [
+            "野鬃",
+            "砾"
+          ],
+          "pivot": "二本优先补守路和对空。",
+          "tips": [
+            [
+              "一二本普通商店只有两名本家。野鬃和砾在部署时给已激活的本家叠层，等第三名上场后再期待叠层。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "三骑士部署叠层，准备最右替补",
+          "key": [
+            "历阵锐枪芬",
+            "瑕光",
+            "玛恩纳"
+          ],
+          "levelUp": "三骑士能承压再上四本拿输出。",
+          "need": [
+            [
+              "卡西米尔",
+              3
+            ]
+          ],
+          "ops": [
+            "砾",
+            "野鬃",
+            "瑕光",
+            "历阵锐枪芬",
+            "远牙",
+            "玛恩纳"
+          ],
+          "pivot": "没有可用替补时先保证场上防线。",
+          "tips": [
+            [
+              "瑕光部署叠层。历阵锐枪芬被击倒时从整备区呼叫本家，优先最右；把准备接班的本家留在最右侧。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六骑士轮换触发攻击真伤",
+          "key": [
+            "焰尾",
+            "玛恩纳"
+          ],
+          "levelUp": "五本先凑六名上场并留下替补，再追六阶。",
+          "need": [
+            [
+              "卡西米尔",
+              6
+            ]
+          ],
+          "ops": [
+            "砾",
+            "瑕光",
+            "历阵锐枪芬",
+            "远牙",
+            "玛恩纳",
+            "焰尾",
+            "薇薇安娜",
+            "耀骑士临光",
+            "锏"
+          ],
+          "pivot": "最右侧缺骑士时先调备战区，避免轮换中断。",
+          "required_rightmost_bench_pact": "卡西米尔",
+          "tips": [
+            [
+              "六名不同本家在场后，地面骑士被击倒由整备区最右本家接替。六人普通效果在部署或开启技能后30秒内攻击附加55%攻击力的真伤。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "野鬃、砾开局，留能封路的前排。三骑士部署叠层，准备最右替补。六骑士轮换触发攻击真伤。",
+      "tag": "本版机制推演",
+      "up": "卫戍助手",
+      "verdict": "按12月2日商店等阶、普通干员特质及在场盟约效果编排。升本和转阵条件为助手建议，暂无本版完整对局验证。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-03",
+      "evidenceLevel": "本版机制与更新后分支实战",
+      "evidenceNote": "12月4日3:01柠檬味の小小猪发布复奏队四人终极矩兽及隐藏铳完整对局，说明四本晋升即获得冻河、灵巧组件属于发牌特别好的分支。下列普通三乌起手仍由本版机制推演，视频只补证中后期乌萨斯/灵巧/迅捷分支与眩晕站位条件。作者自述隐藏铳播报疑似异常，未将其用于胜率或伤害校准。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "乌萨斯",
+          6
+        ]
+      ],
+      "id": "ursus-freeze-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "乌萨斯 · 转固定层与冻河",
+      "pact": "乌萨斯",
+      "requiredStrategies": [],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "12月4日新增来源以公开视频信息接口的作者、发布日期和简介核对；未新增逐帧录像验收。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1DUkyziEiM/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1DUkyziEiM/",
+        "https://ak.hypergryph.com/news/6239",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "折桠、烈夏起步，二本拼三乌",
+          "key": [
+            "折桠",
+            "烈夏",
+            "真理"
+          ],
+          "levelUp": "三乌稳住再升本，不为追同名牌空刷。",
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ]
+          ],
+          "ops": [
+            "折桠",
+            "烈夏",
+            "真理"
+          ],
+          "pivot": "没有转固定层的牌时先补即时战力。",
+          "tips": [
+            [
+              "折桠把临时层数转为固定，烈夏开战给已激活乌萨斯临时层。真理现属乌萨斯和奥术，二本可补开三乌。",
+              null
+            ]
+          ],
+          "title": "前期",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "乌啾转层，维伊补持续输出",
+          "key": [
+            "乌啾",
+            "维伊"
+          ],
+          "levelUp": "转层和阻挡都能维持，再升四、五本。",
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ]
+          ],
+          "ops": [
+            "折桠",
+            "烈夏",
+            "真理",
+            "乌啾",
+            "奥尔佳",
+            "赫拉格",
+            "维伊"
+          ],
+          "pivot": "少乌啾可先靠折桠，不卖唯一承伤位。",
+          "tips": [
+            [
+              "乌啾进入休整期按场上本家人数转固定层。维伊随层数获得攻速，赫拉格靠部署给已激活的本家加层。",
+              null
+            ],
+            [
+              "若本局为二重奏，四本首次晋升可多领一次五阶奖励，冻河提前出现后可接灵巧、迅捷；作者该局说明发牌特别好，未碰到冻河时继续用现有阵容守路。",
+              null
+            ]
+          ],
+          "title": "中期",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "冻河覆盖击倒点，塔露拉按来牌收尾",
+          "key": [
+            "冻河",
+            "乌啾",
+            "塔露拉"
+          ],
+          "levelUp": "五本有持续输出时再上六本，避免只为塔露拉耗尽资金。",
+          "need": [
+            [
+              "乌萨斯",
+              6
+            ]
+          ],
+          "ops": [
+            "折桠",
+            "乌啾",
+            "维伊",
+            "赫拉格",
+            "冻河",
+            "怒潮凛冬",
+            "塔露拉",
+            "真理",
+            "奥尔佳"
+          ],
+          "pivot": "强敌击倒少时优先补对单，勿只堆叠层位。",
+          "tips": [
+            [
+              "普通冻河每轮乌萨斯和迅捷叠层上限分别为16和8，摆在击倒集中的路段。塔露拉到来再强化击倒产出的临时层；是否凑副盟约看空位。",
+              null
+            ],
+            [
+              "保留冻河与其身前叠层位共同覆盖的接敌区域；远处提前眩晕敌人可能使身前干员打不到目标。作者实战中W的站位导致奥尔佳无法攻击，损失叠层。",
+              null
+            ]
+          ],
+          "title": "后期",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [],
+      "summary": "折桠、烈夏起步，二本拼三乌。乌啾转层，维伊补持续输出。冻河覆盖击倒点，塔露拉按来牌收尾。",
+      "tag": "本版机制与更新后分支实战",
+      "up": "卫戍助手（基础路线）／柠檬味の小小猪（分支实战）",
+      "verdict": "12月4日3:01柠檬味の小小猪发布复奏队四人终极矩兽及隐藏铳完整对局，说明四本晋升即获得冻河、灵巧组件属于发牌特别好的分支。下列普通三乌起手仍由本版机制推演，视频只补证中后期乌萨斯/灵巧/迅捷分支与眩晕站位条件。作者自述隐藏铳播报疑似异常，未将其用于胜率或伤害校准。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-04",
+      "evidenceLevel": "维护前攻略／本版机制核对",
+      "evidenceNote": "SquadPool罗素攻略源于11月9日；统御号令的精锐人数效果与主组件身份仍适用。按本版修正格雷伊随机发装、霍尔海雅单战叠层上限、余失去灵巧及四本自然获取霍尔海雅的条件。维护前的精锐成型战绩没有用作本版胜率。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "精准",
+          3
+        ],
+        [
+          "灵巧",
+          3
+        ],
+        [
+          "坚守",
+          3
+        ]
+      ],
+      "id": "russo-elite-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "罗素精灵 · 精锐与中本组件",
+      "pact": "精准",
+      "requiredStrategies": [
+        "统御号令"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "SquadPool当前公开阵容脚本的带时间点整理与12月2日本版干员、策略资料交叉核对；维护前实战结论保持原日期。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1N4Wb6DE9G/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1N4Wb6DE9G/",
+        "https://squad-pool.com/arknights-pacts?v=l&lu=preci-russo",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "保留能守路的精锐对子",
+          "key": [
+            "承曦格雷伊",
+            "云迹"
+          ],
+          "levelUp": "有过渡战力再上三本。",
+          "need": [
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "承曦格雷伊",
+            "云迹",
+            "摆渡人",
+            "灰喉"
+          ],
+          "pivot": "没有合适对子先补阻挡和回复。",
+          "tips": [
+            [
+              "统御号令按场上精锐人数增益精锐。二本寻找格雷伊与云迹，晋升当前能守路的对子，三本后再找空弦。格雷伊本版获得时为三种装备随机一件。",
+              null
+            ]
+          ],
+          "title": "低本过渡",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "精准灵巧与坚守治疗",
+          "key": [
+            "空弦",
+            "承曦格雷伊",
+            "云迹"
+          ],
+          "levelUp": "三本已有主框架可停本晋升，确需四阶补位再升。",
+          "need": [
+            [
+              "精准",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ],
+            [
+              "坚守",
+              2
+            ]
+          ],
+          "ops": [
+            "空弦",
+            "承曦格雷伊",
+            "云迹",
+            "车尔尼",
+            "青枳",
+            "摆渡人",
+            "华法琳",
+            "霍尔海雅"
+          ],
+          "pivot": "少空弦时先用灰喉保持精准人数。",
+          "tips": [
+            [
+              "按实际在场人数激活副盟约。霍尔海雅自然商店四本才出现，本版普通开技能每次4层、单战8层；空弦和渡桥的位置取决于叠层目标，不沿用旧三次技能满层的数字。",
+              null
+            ]
+          ],
+          "title": "中本组件",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "将实际主力晋升并保住治疗",
+          "key": [
+            "空弦",
+            "云迹"
+          ],
+          "levelUp": "能守则停中本对精锐和找装备。",
+          "need": [
+            [
+              "精准",
+              3
+            ],
+            [
+              "灵巧",
+              3
+            ],
+            [
+              "坚守",
+              3
+            ]
+          ],
+          "ops": [
+            "空弦",
+            "承曦格雷伊",
+            "云迹",
+            "车尔尼",
+            "青枳",
+            "华法琳",
+            "霍尔海雅",
+            "余"
+          ],
+          "pivot": "换人后重新数盟约与阻挡；缺人时先保已激活的效果。",
+          "tips": [
+            [
+              "原攻略的终局三副盟约是目标人数，需要部署位与实际到手干员同时满足。余本版已无灵巧，不能直接替换摆渡人后仍按原灵巧人数计算。",
+              null
+            ]
+          ],
+          "title": "精锐和装备",
+          "tone": 2,
+          "when": "4本及以上"
+        }
+      ],
+      "strategies": [
+        [
+          "统御号令",
+          "限定",
+          "按本局已选策略使用"
+        ]
+      ],
+      "summary": "按已获得的精锐卡过渡，承曦格雷伊、云迹接灵巧，空弦接精准与远见；生存不足补坚守治疗。",
+      "tag": "维护前攻略／本版机制核对",
+      "up": "当归_dang（维护前攻略）／卫戍助手（本版条件核对）",
+      "verdict": "SquadPool罗素攻略源于11月9日；统御号令的精锐人数效果与主组件身份仍适用。按本版修正格雷伊随机发装、霍尔海雅单战叠层上限、余失去灵巧及四本自然获取霍尔海雅的条件。维护前的精锐成型战绩没有用作本版胜率。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-04",
+      "evidenceLevel": "维护前攻略／本版机制核对",
+      "evidenceNote": "SquadPool该路线取自11月12日空气在说话。大丑策略、砾部署叠不屈、云迹技能叠层和夜莺协防仍可按本版规则使用。已改写承曦格雷伊随机发装、电话获取和悬赏取舍，不继承固定回合升金或贵悬赏均可选的结论。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "不屈",
+          2
+        ],
+        [
+          "灵巧",
+          2
+        ],
+        [
+          "协防干员",
+          2
+        ]
+      ],
+      "id": "robot-indom-agility-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "森蚺大丑 · 不屈灵巧",
+      "pact": "不屈",
+      "requiredStrategies": [
+        "暴躁铁皮"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "SquadPool当前公开阵容脚本的带时间点整理与12月2日本版干员、策略资料交叉核对；维护前实战结论保持原日期。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1o8WR6CErt/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1o8WR6CErt/",
+        "https://squad-pool.com/arknights-pacts?v=l&lu=tiepi-indom",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "大丑守路，砾与云迹建立叠层",
+          "key": [
+            "“暴躁铁皮”",
+            "砾",
+            "云迹"
+          ],
+          "levelUp": "有够用的阻挡回复可停二本找晋升材料。",
+          "need": [
+            [
+              "不屈",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "“暴躁铁皮”",
+            "摆渡人",
+            "砾",
+            "云迹",
+            "承曦格雷伊",
+            "渡桥"
+          ],
+          "pivot": "电话未出现时按当前战力升本，避免把精锐大丑当作必得结果。",
+          "tips": [
+            [
+              "先核对不屈与灵巧能否激活。砾部署叠已激活的本家；云迹靠开技能叠层。承曦格雷伊现在随机发三种装备之一，无法保证补狙击镜。",
+              null
+            ]
+          ],
+          "title": "低本叠层",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "加入远见和协防治疗",
+          "key": [
+            "“暴躁铁皮”",
+            "空弦"
+          ],
+          "levelUp": "大丑战力充足再转高阶装备。",
+          "need": [
+            [
+              "不屈",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "“暴躁铁皮”",
+            "砾",
+            "风丸",
+            "云迹",
+            "承曦格雷伊",
+            "空弦",
+            "渡桥",
+            "夜莺"
+          ],
+          "pivot": "治疗未到先保现有回复，不为远见收益卖唯一治疗。",
+          "tips": [
+            [
+              "空弦与渡桥面向目标叠层；夜莺到手可与大丑激活协防干员。整备区的特定盟约效果与在场增益分开核对，不把200层目标当作通关门槛。",
+              null
+            ]
+          ],
+          "title": "三本补位",
+          "tone": 2,
+          "when": "3本"
+        },
+        {
+          "goal": "补装备与生存支援",
+          "key": [
+            "“暴躁铁皮”",
+            "夜莺"
+          ],
+          "levelUp": "能守路后再买高阶配装所需的本数。",
+          "need": [
+            [
+              "不屈",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ],
+            [
+              "协防干员",
+              2
+            ]
+          ],
+          "ops": [
+            "“暴躁铁皮”",
+            "砾",
+            "云迹",
+            "空弦",
+            "夜莺",
+            "凯瑟琳",
+            "缪尔赛思"
+          ],
+          "pivot": "没有精锐或关键装备时优先保血和队伍承伤。",
+          "tips": [
+            [
+              "高级装备按当前实际持有和槽位分配，凯瑟琳抽装与商店电话均有随机性。首领前检查对空、承伤和治疗覆盖，悬赏结合具体敌人机制选择。",
+              null
+            ]
+          ],
+          "title": "终局配装",
+          "tone": 2,
+          "when": "4–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "暴躁铁皮",
+          "限定",
+          "按本局已选策略使用"
+        ]
+      ],
+      "summary": "大丑带装守路，砾叠不屈，云迹叠灵巧；按实际电话与装备晋升，生存不足先补治疗。",
+      "tag": "维护前攻略／本版机制核对",
+      "up": "空气在说话（维护前攻略）／卫戍助手（本版条件核对）",
+      "verdict": "SquadPool该路线取自11月12日空气在说话。大丑策略、砾部署叠不屈、云迹技能叠层和夜莺协防仍可按本版规则使用。已改写承曦格雷伊随机发装、电话获取和悬赏取舍，不继承固定回合升金或贵悬赏均可选的结论。"
+    },
+    {
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-04",
+      "evidenceLevel": "维护前攻略／本版机制核对",
+      "evidenceNote": "SquadPool该分支为白樱11月14日三本停本路线。按12月2日修正海沫灵巧、深靛与棘刺特质、三合一奖励和自然商店本数。强制休整与旅骨售出价叠层条件仍可使用，维护前回合表作为原路线参考。",
+      "excludedStrategies": [],
+      "final": [
+        [
+          "伊比利亚",
+          6
+        ],
+        [
+          "坚守",
+          3
+        ],
+        [
+          "聚合",
+          2
+        ]
+      ],
+      "id": "iberia-stead-aggregate-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "伊比利亚 · 三本坚守聚合",
+      "pact": "伊比利亚",
+      "requiredStrategies": [
+        "强制休整"
+      ],
+      "reviewedAt": "2026-12-04",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "SquadPool当前公开阵容脚本的带时间点整理与12月2日本版干员、策略资料交叉核对；维护前实战结论保持原日期。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1WGWr6UEhb/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1WGWr6UEhb/",
+        "https://squad-pool.com/arknights-pacts?v=l&lu=iberia-3",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "三伊与坚守聚合",
+          "key": [
+            "旅骨",
+            "海沫",
+            "蓝毒"
+          ],
+          "levelUp": "能支付升本后买牌并维持守线时再上三。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ],
+            [
+              "坚守",
+              2
+            ],
+            [
+              "聚合",
+              2
+            ]
+          ],
+          "ops": [
+            "旅骨",
+            "海沫",
+            "蓝毒",
+            "深靛",
+            "罗比菈塔",
+            "青枳",
+            "蛇屠箱",
+            "褐果",
+            "瑰盐"
+          ],
+          "pivot": "关键本家尚未到先用深靛和治疗保血。",
+          "tips": [
+            [
+              "旅骨与海沫均在三本自然商店。强制休整可给已持有干员多触发一次休整期结束时特质。海沫本版是灵巧，不能沿用原奥术人数。",
+              null
+            ]
+          ],
+          "title": "低本生存",
+          "tone": 2,
+          "when": "1–3本"
+        },
+        {
+          "goal": "精锐旅骨海沫与晋升流明",
+          "key": [
+            "旅骨",
+            "海沫",
+            "流明"
+          ],
+          "levelUp": "本家和生存都够可停三本晋升；缺稳定四阶时转四本。",
+          "need": [
+            [
+              "伊比利亚",
+              3
+            ],
+            [
+              "坚守",
+              2
+            ],
+            [
+              "聚合",
+              2
+            ]
+          ],
+          "ops": [
+            "旅骨",
+            "海沫",
+            "蓝毒",
+            "流明",
+            "温蒂",
+            "罗比菈塔",
+            "瑰盐",
+            "深靛",
+            "青枳"
+          ],
+          "pivot": "六伊未齐先保坚守聚合，不为追人数卖治疗。",
+          "tips": [
+            [
+              "三本三合一可领四阶奖励，流明是否命中有随机性；流明和温蒂自然商店需四本。叠层目标按旅骨身前一格和实际售出价格核对。",
+              null
+            ]
+          ],
+          "title": "三本停留",
+          "tone": 2,
+          "when": "3–4本"
+        },
+        {
+          "goal": "六伊与持续回复",
+          "key": [
+            "蓝毒",
+            "流明",
+            "温蒂"
+          ],
+          "levelUp": "五阶实际需要时再升，已成型可留本找精锐。",
+          "need": [
+            [
+              "伊比利亚",
+              6
+            ],
+            [
+              "坚守",
+              3
+            ],
+            [
+              "聚合",
+              2
+            ]
+          ],
+          "ops": [
+            "旅骨",
+            "海沫",
+            "蓝毒",
+            "流明",
+            "温蒂",
+            "引星棘刺",
+            "棘刺",
+            "青枳",
+            "夜莺"
+          ],
+          "pivot": "换棘刺前重新数副盟约，不把引星棘刺作为无条件替换。",
+          "tips": [
+            [
+              "普通棘刺与引星棘刺的盟约和本版特质不同，按奥术或迅捷实际需求取舍。伊比利亚法术流失的装备触发限制单独核对。",
+              null
+            ]
+          ],
+          "title": "本家成型",
+          "tone": 2,
+          "when": "4–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "强制休整",
+          "限定",
+          "按本局已选策略使用"
+        ]
+      ],
+      "summary": "旅骨和海沫发展本家，用坚守聚合维持生存；三本晋升奖励找流明，按战力决定升本。",
+      "tag": "维护前攻略／本版机制核对",
+      "up": "白樱iridescent（维护前攻略）／卫戍助手（本版条件核对）",
+      "verdict": "SquadPool该分支为白樱11月14日三本停本路线。按12月2日修正海沫灵巧、深靛与棘刺特质、三合一奖励和自然商店本数。强制休整与旅骨售出价叠层条件仍可使用，维护前回合表作为原路线参考。"
+    }
+  ],
+  "schemaVersion": 1,
+  "sourceCoverage": {
+    "adaptedLegacyBranches": [
+      "russo-elite-dec",
+      "robot-indom-agility-dec",
+      "iberia-stead-aggregate-dec"
+    ],
+    "historicalReferenceOnly": [
+      "reverse"
+    ],
+    "reviewedAt": "2026-12-04",
+    "sourceSha256": "24ee3520acada420f74a7476b067013f103d3a79de41ad8b1f3d081fd8bd7c9d",
+    "sourceUrl": "https://squad-pool.com/arknights-lineups-data.js",
+    "squadpoolCount": 28
+  }
+}
