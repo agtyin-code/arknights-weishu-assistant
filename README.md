@@ -2,16 +2,16 @@
 
 ## 更新说明
 
-**0.13.0-preview.9 预览版** · 2026 年 12 月 11 日 · 上一个公开版本 0.13.0-preview.8
+**0.13.0-preview.10 预览版** · 2026 年 12 月 19 日 · 上一个公开版本 0.13.0-preview.9
 
-- **一次升级，接入打法资料订阅。** 当前 `V3_1_1` 规则的流派与运营资料使用独立版本号，新增打法和资料修订可通过 JSON 更新，继续在原来的流派与拿牌入口查看。
-- **日常只更新资料。** 没有新增或修订就跳过发布；游戏更新需要适配，或确认软件问题时，再发布程序版本。
-- **保留现有对局功能。** 商店、悬赏、图鉴、推演详情、输出统计和战绩继续使用。经验粗估的既有回放范围仍只有 1 场，不新增准确率承诺。
-- **本版为普通更新。** 启动时校验本机版本并检查程序更新，运行期间默认每 30 分钟静默检查，可用安装包后台下载。普通更新等游戏关闭后提示并由你确认安装，明确的重大或安全更新才允许局内提醒。
+- **铃兰**的图鉴和离线流派提示已修正。普通只触发身前一格，精锐才触发身前两格。
+- **凛御银灰**的叠层上限加成包括自身。华法琳、阿米娅等八名干员的说明也明确了身前一格的范围。
+- **打法包修订 7** 另行发布，补充六炎的陨星站位和铃兰二本叙的御守取舍。0.13.0-preview.9 也能收到打法，修复内置图鉴请升级程序。
+- **本版为普通更新。** 对局期间后台下载，游戏关闭后再提示安装。
 
-[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/WeishuAssistant-0.13.0-preview.9-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.9/SHA256SUMS.txt)
+[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/SHA256SUMS.txt)
 
-[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.9) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.10) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
 
 ## 这款助手能做什么？
 
@@ -35,7 +35,7 @@
 
 从旧版升级时，先退出助手，再运行新版安装包。适用于 **Windows x64** 和《明日方舟》PC 端。
 
-本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.9 属于普通更新。**
+本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.10 属于普通更新。**
 
 ## 功能目录
 

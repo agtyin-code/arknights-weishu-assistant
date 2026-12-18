@@ -1,3 +1,39 @@
+# 卫戍助手 0.13.0-preview.10 预览版
+
+2026 年 12 月 19 日 · 上一个公开版本 **0.13.0-preview.9**
+
+这次修复内置干员图鉴和离线流派说明中的站位错误，适用于国服卫戍协议「规程」当前规则 `V3_1_1`。
+
+## 对局里要注意什么
+
+- **铃兰**进入休整期时，普通只触发身前一格，精锐才触发身前两格。请把有「获得时」特质的干员放在对应位置。开局策略「御守之力」仍由你选择目标。
+- **凛御银灰**的普通和精锐说明都补上了自身。战斗中，自己及身前一格符合谢拉格或灵巧条件的干员，叠层上限分别提高 75% 和 150%。这项修正沿用[国服 12 月 2 日的说明](https://ak.hypergryph.com/news/6239)。
+- **另外八名干员**的图鉴明确写出「身前一格」，包括华法琳、阿米娅、塞雷娅、空弦、渡桥、旅骨、莎草和帕拉斯。普通、精锐分别核对，依据为[本期干员特质表](https://wiki.biligame.com/arknights/卫戍协议·规程·序列I/S.W.E.E.P.报告)。
+
+## 打法订阅
+
+[独立资料包](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/strategy-packs/V3_1_1/current.json)同期更新到修订 7。六炎新增陨星补迅捷的站位条件，铃兰二本叙补充了守线吃紧时如何选御守目标、六本找不到缪尔赛思时如何停刷。攻略参考四人终极模拟复盘，实际选择仍要看本局可用盟约、来牌和站位。
+
+已安装 0.13.0-preview.9 的用户也可以单独收到这些打法，下载后下次启动助手生效。修复内置图鉴需要升级程序。程序和资料继续分别更新。
+
+## 下载与升级
+
+| 文件 | 用途 |
+| --- | --- |
+| [Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-setup.exe) | 退出旧助手后运行，安装后照常启动。 |
+| [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-portable.zip) | 完整解压后运行 `启动助手.cmd`。 |
+| [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/SHA256SUMS.txt) | 核对两个下载文件。 |
+
+**本版为普通更新。** 默认启动时校验版本并检查更新，后台每 30 分钟检查一次。安装包在后台下载校验，等游戏关闭后再提示，由你确认安装。
+
+本次验证覆盖图鉴、模拟局面下的推荐和更新流程，未新增游戏实战或胜率校准结论。
+
+**免费下载和使用，禁止售卖。** 分享或修改时请保留来源、协议与改动说明。详见[开发者协议](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/LICENSE.md)。
+
+[完整功能介绍](https://github.com/agtyin-code/arknights-weishu-assistant#readme) · [上一公开版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.9) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+
+---
+
 # 卫戍助手 0.13.0-preview.9 预览版
 
 2026 年 12 月 11 日 · 上一个公开版本 **0.13.0-preview.8**
