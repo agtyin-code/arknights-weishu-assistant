@@ -101,6 +101,63 @@
       },
       "status": "partial"
     },
+    "kazimierz-agility-dec": {
+      "branch_requirements": [
+        {
+          "id": "support-pool",
+          "required_any": [
+            [
+              "折桠",
+              "幽灵鲨",
+              "摆渡人",
+              "宴",
+              "风丸",
+              "森蚺",
+              "斥罪",
+              "隐德来希",
+              "史尔特尔"
+            ]
+          ],
+          "status": "partial"
+        }
+      ],
+      "name": "灵巧卡西米尔 · 云迹与玛恩纳",
+      "required_all": [
+        "云迹",
+        "砾",
+        "玛恩纳"
+      ],
+      "required_any": [
+        [
+          "野鬃",
+          "瑕光",
+          "历阵锐枪芬",
+          "远牙",
+          "薇薇安娜",
+          "焰尾",
+          "耀骑士临光",
+          "锏"
+        ]
+      ],
+      "required_pacts_all": [
+        "卡西米尔",
+        "不屈",
+        "灵巧"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "access": "核对12月19日投稿及作者置顶图。图中未标明模式和难度，未逐帧复盘或测算胜率。",
+        "references": [
+          "https://www.bilibili.com/video/BV1uGUBzbEW4/",
+          "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://wiki.biligame.com/arknights/卫戍协议·规程·序列I/S.W.E.E.P.报告"
+        ],
+        "url": "https://www.bilibili.com/video/BV1uGUBzbEW4/"
+      },
+      "status": "partial"
+    },
     "kazimierz-relief-dec": {
       "name": "卡西米尔 · 最右替补轮换",
       "required_all": [],
@@ -427,6 +484,74 @@
       },
       "status": "partial"
     },
+    "ursus-swift-agility-dec": {
+      "branch_requirements": [
+        {
+          "id": "support-pool",
+          "required_any": [
+            [
+              "陨星",
+              "波登可",
+              "卡涅利安",
+              "初雪",
+              "忍冬",
+              "青枳",
+              "溯光星源",
+              "焰尾",
+              "引星棘刺",
+              "烛煌",
+              "妮芙",
+              "蕾缪安"
+            ],
+            [
+              "折桠",
+              "烈夏",
+              "真理",
+              "乌啾",
+              "赫拉格",
+              "维伊",
+              "怒潮凛冬",
+              "冻河",
+              "塔露拉"
+            ]
+          ],
+          "status": "partial"
+        }
+      ],
+      "name": "迅捷灵巧乌萨斯 · 奥尔佳叠层",
+      "required_all": [
+        "奥尔佳",
+        "华法琳"
+      ],
+      "required_any": [
+        [
+          "W",
+          "冻河"
+        ]
+      ],
+      "required_pacts_all": [
+        "乌萨斯",
+        "迅捷",
+        "灵巧"
+      ],
+      "required_pacts_any": [],
+      "source": {
+        "access": "核对12月19日投稿、作者更正及评论区修订图，图上署期为12月16日。两局昆图斯四人终极的标题、简介用于核实转阵背景，未逐帧复盘。",
+        "references": [
+          "https://www.bilibili.com/video/BV1YkULzzEA6/",
+          "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504",
+          "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327506539216",
+          "https://www.bilibili.com/video/BV1b4CmzGE4Z/",
+          "https://www.bilibili.com/video/BV1C5C2zhE7z/",
+          "https://www.bilibili.com/video/BV1QmULzKEKU/",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+          "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+          "https://wiki.biligame.com/arknights/卫戍协议·规程·序列I/S.W.E.E.P.报告"
+        ],
+        "url": "https://www.bilibili.com/video/BV1YkULzzEA6/"
+      },
+      "status": "partial"
+    },
     "victoria-forge-dec": {
       "name": "维多利亚 · 铺装升锤",
       "required_all": [],
@@ -497,8 +622,8 @@
     }
   },
   "gameplayVersion": "V3_1_1",
-  "reviewedAt": "2026-12-19",
-  "revision": 7,
+  "reviewedAt": "2026-12-20",
+  "revision": 8,
   "routes": [
     {
       "alts": [],
@@ -4206,6 +4331,726 @@
       "tag": "社区分时攻略与本版机制核对",
       "up": "扬汤yangtang（教学）／SquadPool（分时整理）／卫戍助手",
       "verdict": "教学主张留在二本。分时整理中约1分14秒讲取冰，2分37秒后讲首领配装。流程依赖晋升奖励和关键低阶牌。第9回合起的检查点供常规节奏参考，原片模式与不同难度的通过率未核实。"
+    },
+    {
+      "actor_roles": {
+        "云迹": {
+          "kind": "mechanism_core",
+          "source_ref": "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217"
+        },
+        "玛恩纳": {
+          "kind": "main_carry",
+          "source_ref": "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217"
+        },
+        "砾": {
+          "kind": "mechanism_core",
+          "source_ref": "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217"
+        },
+        "隐德来希": {
+          "kind": "stacking",
+          "source_ref": "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217"
+        }
+      },
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-19",
+      "evidenceLevel": "作者图解与本版机制核对",
+      "evidenceNote": "图中的回合数供资金充足且防线稳定时参考。检索结果按本版道具说明处理。终局人数按场上不同干员重算，示例由助手配齐。 核对12月19日投稿及作者置顶图。图中未标明模式和难度，未逐帧复盘或测算胜率。",
+      "excludedModes": [
+        "mode_single_funny"
+      ],
+      "excludedStrategies": [],
+      "final": [
+        [
+          "卡西米尔",
+          3
+        ],
+        [
+          "不屈",
+          3
+        ],
+        [
+          "灵巧",
+          2
+        ]
+      ],
+      "id": "kazimierz-agility-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "灵巧卡西米尔 · 云迹与玛恩纳",
+      "pact": "卡西米尔",
+      "requiredStrategies": [
+        "至纯凝结",
+        "幻画为真",
+        "纸片替身",
+        "集结指示",
+        "精巧设计"
+      ],
+      "reviewedAt": "2026-12-20",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "核对12月19日投稿及作者置顶图。图中未标明模式和难度，未逐帧复盘或测算胜率。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1uGUBzbEW4/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1uGUBzbEW4/",
+        "https://www.bilibili.com/video/BV1uGUBzbEW4/#reply323584877217",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://wiki.biligame.com/arknights/卫戍协议·规程·序列I/S.W.E.E.P.报告"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "留野鬃、霜叶。先确认能拿云迹和砾。",
+          "key": [
+            "野鬃",
+            "霜叶"
+          ],
+          "levelUp": "第2回合若升后还能补人，考虑上二本。",
+          "min_on_board_by_pact": {
+            "卡西米尔": 1
+          },
+          "need": [],
+          "ops": [
+            "野鬃",
+            "霜叶",
+            "折桠",
+            "幽灵鲨"
+          ],
+          "pivot": "灵巧与奇迹同禁就换线。灵巧与不屈同禁也不宜追。",
+          "tips": [
+            [
+              "看禁用项后再看实际能拿的干员。只有不屈被禁时，离开二本前先数能上场的不同不屈干员，凑不齐三名就换线。",
+              null
+            ],
+            [
+              "场上先有骑士再看自动推荐。其他干员暂时守路时，可以手选查看各阶段目标。",
+              null
+            ]
+          ],
+          "title": "核对卡池",
+          "tone": 2,
+          "when": "1本"
+        },
+        {
+          "goal": "拿云迹、砾。星极或星源补奇迹，霜叶补灵巧。",
+          "key": [
+            "云迹",
+            "砾",
+            "星极",
+            "星源",
+            "承曦格雷伊"
+          ],
+          "levelUp": "二本晋升可补第三名骑士，缺人再上三本。",
+          "min_on_board_by_pact": {
+            "卡西米尔": 1
+          },
+          "need": [
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "云迹",
+            "砾",
+            "星极",
+            "星源",
+            "承曦格雷伊",
+            "霜叶",
+            "野鬃",
+            "折桠",
+            "宴",
+            "瑕光",
+            "历阵锐枪芬",
+            "奥尔佳"
+          ],
+          "pivot": "不屈被禁且凑不齐三人就转阵，单砾守路别堆减血装。",
+          "tips": [
+            [
+              "缪尔赛思可直接晋升云迹，夕可复制带装备的精锐云迹。风丸选不需要的二阶格随机换牌。杰西卡的寻呼模块可给霜叶或星极，按第一盟约看候选。机械师先找精打细算玩偶或见钱眼开玩偶。",
+              null
+            ],
+            [
+              "简易通讯机给霜叶或星极有机会找云迹，给野鬃可找砾，结果随机。卫戍推荐信可给云迹。两名不同奇迹可以算上整备区。云迹开技能只给已激活的自身盟约加层，普通每回合最多6层，精锐12层。",
+              null
+            ],
+            [
+              "二本普通商店的骑士只有野鬃和砾。晋升奖励遇到瑕光或历阵锐枪芬可补第三名。拿到奥尔佳时可把乌萨斯呼吸器交给砾补阻挡。",
+              null
+            ]
+          ],
+          "title": "云迹开技能",
+          "tone": 2,
+          "when": "2本"
+        },
+        {
+          "goal": "三名不同骑士同场，再靠砾部署叠层。",
+          "key": [
+            "砾",
+            "瑕光",
+            "历阵锐枪芬",
+            "云迹"
+          ],
+          "levelUp": "第7至9回合看资金升四本，云迹一精锐一普通可提早。",
+          "min_on_board_by_pact": {
+            "卡西米尔": 2
+          },
+          "need": [
+            [
+              "卡西米尔",
+              3
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "砾",
+            "瑕光",
+            "历阵锐枪芬",
+            "云迹",
+            "野鬃",
+            "霜叶",
+            "星极",
+            "承曦格雷伊",
+            "奥尔佳",
+            "折桠",
+            "宴"
+          ],
+          "pivot": "砾倒下就会漏怪时，先补阻挡再换装。",
+          "tips": [
+            [
+              "砾每次部署给已激活的卡西米尔和不屈各加2层，普通每战上限12层。能接班再考虑不屈弹射器缩短再部署时间，生命上限会降低30%。源石溶剂会持续扣血。两张云迹只算一名。",
+              null
+            ]
+          ],
+          "title": "让砾反复部署",
+          "tone": 2,
+          "when": "3本"
+        },
+        {
+          "goal": "留钱买玛恩纳。奇迹百层保四阶，具体人选随机。",
+          "key": [
+            "玛恩纳",
+            "砾",
+            "云迹"
+          ],
+          "levelUp": "四本先补输出和装备，五阶看晋升奖励。",
+          "min_on_board_by_pact": {
+            "卡西米尔": 2
+          },
+          "need": [
+            [
+              "卡西米尔",
+              3
+            ],
+            [
+              "不屈",
+              3
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "玛恩纳",
+            "砾",
+            "云迹",
+            "野鬃",
+            "瑕光",
+            "历阵锐枪芬",
+            "折桠",
+            "宴",
+            "霜叶",
+            "星极",
+            "星源",
+            "隐德来希",
+            "薇薇安娜",
+            "焰尾"
+          ],
+          "pivot": "奇迹未开就按现有资金补人，别把钱刷光。",
+          "tips": [
+            [
+              "奇迹首次到100层后，四本刷新至少有一名四阶干员，具体人选随机。目标离玛恩纳至少3格才有精准狙击镜增伤，靠近出怪口时可换伊比利亚骨刺刀或动能单手弩。",
+              null
+            ],
+            [
+              "五阶奖励优先看隐德来希，休整期结束给已激活的自身盟约加层。缺第三名骑士可拿薇薇安娜或焰尾。",
+              null
+            ]
+          ],
+          "title": "找玛恩纳",
+          "tone": 2,
+          "when": "4本"
+        },
+        {
+          "goal": "按场上不同干员凑三骑士、三不屈、二灵巧。",
+          "key": [
+            "隐德来希",
+            "玛恩纳",
+            "砾"
+          ],
+          "levelUp": "先补齐人数，留出空位再加第二名玛恩纳。",
+          "min_on_board_by_pact": {
+            "卡西米尔": 3
+          },
+          "need": [
+            [
+              "卡西米尔",
+              3
+            ],
+            [
+              "不屈",
+              3
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "隐德来希",
+            "玛恩纳",
+            "砾",
+            "野鬃",
+            "云迹",
+            "霜叶",
+            "折桠",
+            "宴",
+            "瑕光",
+            "薇薇安娜",
+            "焰尾"
+          ],
+          "pivot": "缺隐德来希时，分别补足不屈和灵巧。",
+          "required_on_board": [
+            "砾",
+            "玛恩纳"
+          ],
+          "tips": [
+            [
+              "六个位置可用砾、玛恩纳、野鬃、隐德来希、云迹、折桠。没有隐德来希时可以换成宴和霜叶，需要多一个位置。砾倒下时若场上满足三不屈，能为全队补5点技力。",
+              null
+            ],
+            [
+              "让玛恩纳紧邻灵巧干员，灵巧达到40层后斜角也能覆盖。多张玛恩纳只算一名骑士，三骑士没有六人轮换效果。",
+              null
+            ]
+          ],
+          "title": "核对三组人数",
+          "tone": 2,
+          "when": "5–6本"
+        }
+      ],
+      "strategies": [
+        [
+          "至纯凝结",
+          "可选",
+          "直接晋升云迹"
+        ],
+        [
+          "幻画为真",
+          "可选",
+          "复制已培养的云迹"
+        ],
+        [
+          "纸片替身",
+          "可选",
+          "从二阶格尝试换牌"
+        ],
+        [
+          "集结指示",
+          "可选",
+          "用寻呼模块补关键牌"
+        ],
+        [
+          "精巧设计",
+          "可选",
+          "用装备刷新找经济和输出装"
+        ]
+      ],
+      "summary": "五种开局策略任选其一。低本用云迹叠灵巧，有奇迹时兼顾刷新。让砾反复部署，四本拿玛恩纳。终局保三卡西米尔、三不屈、二灵巧。按常规节奏安排，极速模拟不套用。",
+      "tag": "作者图解与本版机制核对",
+      "up": "猫鱼喵喵喵喵喵喵喵喵（图解）／卫戍助手",
+      "verdict": "图中的回合数供资金充足且防线稳定时参考。检索结果按本版道具说明处理。终局人数按场上不同干员重算，示例由助手配齐。"
+    },
+    {
+      "actor_roles": {
+        "W": {
+          "kind": "stacking",
+          "source_ref": "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504"
+        },
+        "佩佩": {
+          "kind": "stacking",
+          "source_ref": "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504"
+        },
+        "冻河": {
+          "kind": "stacking",
+          "source_ref": "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504"
+        },
+        "华法琳": {
+          "kind": "mechanism_core",
+          "source_ref": "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504"
+        },
+        "奥尔佳": {
+          "kind": "mechanism_core",
+          "source_ref": "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504"
+        }
+      },
+      "alts": [],
+      "counters": [],
+      "date": "2026-12-19",
+      "evidenceLevel": "作者图解与本版机制核对",
+      "evidenceNote": "作者两局分别转谢拉格和维多利亚，自述来牌顺利。技能按本局可选配置，升本节点须看资金和防线。此分支以奥尔佳、华法琳同时可用为前提。示例站位按本版特质整理。 核对12月19日投稿、作者更正及评论区修订图，图上署期为12月16日。两局昆图斯四人终极的标题、简介用于核实转阵背景，未逐帧复盘。",
+      "excludedModes": [
+        "mode_single_funny"
+      ],
+      "excludedStrategies": [],
+      "final": [
+        [
+          "乌萨斯",
+          3
+        ],
+        [
+          "迅捷",
+          2
+        ],
+        [
+          "灵巧",
+          2
+        ]
+      ],
+      "id": "ursus-swift-agility-dec",
+      "items": [],
+      "kind": "分阶段运营",
+      "name": "迅捷灵巧乌萨斯 · 奥尔佳叠层",
+      "pact": "乌萨斯",
+      "requiredStrategies": [
+        "集结指示",
+        "不稳定要素",
+        "二重奏",
+        "替身娃娃",
+        "人才锁定"
+      ],
+      "reviewedAt": "2026-12-20",
+      "road": [],
+      "roadTips": [],
+      "roles": [],
+      "skills": [],
+      "sourceAccess": "核对12月19日投稿、作者更正及评论区修订图，图上署期为12月16日。两局昆图斯四人终极的标题、简介用于核实转阵背景，未逐帧复盘。",
+      "sourceAsset": "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+      "sourceRevision": "2026-12-02",
+      "sourceUrl": "https://www.bilibili.com/video/BV1YkULzzEA6/",
+      "sourceUrls": [
+        "https://www.bilibili.com/video/BV1YkULzzEA6/",
+        "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327501509504",
+        "https://www.bilibili.com/video/BV1YkULzzEA6/#reply327506539216",
+        "https://www.bilibili.com/video/BV1b4CmzGE4Z/",
+        "https://www.bilibili.com/video/BV1C5C2zhE7z/",
+        "https://www.bilibili.com/video/BV1QmULzKEKU/",
+        "https://github.com/Kengxxiao/ArknightsGameData/blob/35949bf82406c91c122011149f099281104d4698/zh_CN/gamedata/excel/activity_table.json",
+        "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+        "https://wiki.biligame.com/arknights/卫戍协议·规程·序列I/S.W.E.E.P.报告"
+      ],
+      "sources": [],
+      "stages": [
+        {
+          "goal": "先抓折桠、烈夏和镜匠，陨星留给迅捷与灵巧。",
+          "key": [
+            "折桠",
+            "烈夏",
+            "镜匠",
+            "陨星"
+          ],
+          "levelUp": "前三轮买人。第4回合钱够且能守，可连升到三本。",
+          "min_on_board_by_pact": {
+            "乌萨斯": 1
+          },
+          "need": [],
+          "ops": [
+            "折桠",
+            "烈夏",
+            "镜匠",
+            "陨星",
+            "真理",
+            "霜叶",
+            "波登可"
+          ],
+          "pivot": "奥尔佳或华法琳拿不到，改走转固定层与冻河。",
+          "tips": [
+            [
+              "第3回合悬赏有合适的资金奖励可优先选，升本前保留封路位。杰西卡在第4、7、10、13回合进入休整期拿寻呼模块，第一件可给首盟约是乌萨斯的干员。想找奥尔佳要先到三本。",
+              null
+            ],
+            [
+              "场上先有乌萨斯干员再看自动推荐。只有镜匠或陨星时，可以手选查看各阶段目标。",
+              null
+            ]
+          ],
+          "title": "先铺场",
+          "tone": 2,
+          "when": "1–2本"
+        },
+        {
+          "goal": "第5回合起找奥尔佳，开三乌萨斯、二灵巧。",
+          "key": [
+            "奥尔佳",
+            "陨星",
+            "乌啾"
+          ],
+          "levelUp": "有奥尔佳就准备上四本，第7回合还缺也可先升。",
+          "min_on_board_by_pact": {
+            "乌萨斯": 2
+          },
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "奥尔佳",
+            "陨星",
+            "乌啾",
+            "折桠",
+            "烈夏",
+            "真理",
+            "初雪",
+            "青枳",
+            "耶拉"
+          ],
+          "pivot": "钱紧先守路。准备转谢拉格时可留耶拉拿冰。",
+          "tips": [
+            [
+              "奥尔佳搭配折桠、烈夏可开三乌萨斯，加陨星开二灵巧。奥尔佳获得时给乌萨斯呼吸器，后续靠开技能叠层还需要华法琳。作者建议奥尔佳用一技能，以本局配置为准。",
+              null
+            ]
+          ],
+          "title": "拿奥尔佳",
+          "tone": 2,
+          "when": "3本"
+        },
+        {
+          "goal": "华法琳面向身前一格的奥尔佳，W配陨星开迅捷。",
+          "key": [
+            "华法琳",
+            "W",
+            "奥尔佳",
+            "陨星"
+          ],
+          "levelUp": "华法琳或W到手且能守就升五本，尽量赶在第11回合。",
+          "min_on_board_by_pact": {
+            "乌萨斯": 2
+          },
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ],
+            [
+              "迅捷",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "华法琳",
+            "W",
+            "奥尔佳",
+            "陨星",
+            "折桠",
+            "烈夏",
+            "真理",
+            "赫拉格",
+            "涤火杰西卡",
+            "初雪",
+            "青枳"
+          ],
+          "pivot": "缺W先用青枳或初雪配陨星，前排吃紧补赫拉格。",
+          "required_on_board": [
+            "奥尔佳"
+          ],
+          "tips": [
+            [
+              "开战时华法琳把特质给身前一格的奥尔佳。之后奥尔佳每次开技能给自身已激活的盟约各加1层，每轮最多7层。精锐华法琳对应2层和14层。确保敌人能进入奥尔佳攻击范围。",
+              null
+            ],
+            [
+              "作者建议W用一技能。迅捷激活后，普通W在休整期结束加12层。留意眩晕位置，避免把敌人拦在奥尔佳射程外。准备转维多利亚可先留涤火杰西卡。",
+              null
+            ]
+          ],
+          "title": "对准奥尔佳",
+          "tone": 2,
+          "when": "4本"
+        },
+        {
+          "goal": "优先看佩佩、阿米娅和冻河。塞雷娅面向W或涤火杰西卡。",
+          "key": [
+            "佩佩",
+            "阿米娅",
+            "冻河"
+          ],
+          "levelUp": "对子多可留五本晋升拿六阶，能合的少再升六本。",
+          "min_on_board_by_pact": {
+            "乌萨斯": 3
+          },
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ],
+            [
+              "迅捷",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "佩佩",
+            "阿米娅",
+            "冻河",
+            "奥尔佳",
+            "华法琳",
+            "W",
+            "陨星",
+            "烈夏",
+            "折桠",
+            "塞雷娅",
+            "涤火杰西卡",
+            "隐德来希",
+            "凛御银灰",
+            "缪尔赛思",
+            "魔王"
+          ],
+          "pivot": "放不下增益位就保三乌、二迅捷、二灵巧。",
+          "required_on_board": [
+            "奥尔佳"
+          ],
+          "tips": [
+            [
+              "让阿米娅从另一侧紧邻并面向奥尔佳，战斗中放大她每次加层的收益。佩佩要覆盖附近沉睡或眩晕的目标，并让想增益的干员在佩佩身后一格。",
+              null
+            ],
+            [
+              "按作者修订图，塞雷娅身前一格放W补迅捷，或放涤火杰西卡配已激活的维多利亚或坚守。冻河的攻击范围要覆盖击倒点。",
+              null
+            ]
+          ],
+          "title": "分开摆放增益位",
+          "tone": 2,
+          "when": "5本"
+        },
+        {
+          "goal": "先保三乌、二迅捷、二灵巧，有转职再选谢或维。",
+          "key": [
+            "缪尔赛思",
+            "魔王",
+            "塔露拉"
+          ],
+          "levelUp": "六本按空位选高阶，保留仍在起作用的低阶牌。",
+          "min_on_board_by_pact": {
+            "乌萨斯": 3
+          },
+          "need": [
+            [
+              "乌萨斯",
+              3
+            ],
+            [
+              "迅捷",
+              2
+            ],
+            [
+              "灵巧",
+              2
+            ]
+          ],
+          "ops": [
+            "缪尔赛思",
+            "魔王",
+            "塔露拉",
+            "奥尔佳",
+            "华法琳",
+            "W",
+            "陨星",
+            "冻河",
+            "烈夏",
+            "折桠",
+            "佩佩",
+            "帕拉斯",
+            "隐德来希",
+            "初雪",
+            "涤火杰西卡",
+            "耶拉",
+            "凯瑟琳"
+          ],
+          "pivot": "转职没来先守原阵，能上六名不同乌萨斯再开六乌。",
+          "required_on_board": [
+            "奥尔佳"
+          ],
+          "tips": [
+            [
+              "奥尔佳、折桠、烈夏、华法琳、W、陨星可同时满足三组人数。能拿到对应转职时再考虑给奥尔佳加谢拉格或维多利亚，先核对转职后的盟约人数。",
+              null
+            ],
+            [
+              "转谢拉格时用耶拉的不融冰配初雪，转维多利亚时可用凯瑟琳取锤、涤火杰西卡配带装备的队友。若能让外援加入乌萨斯，可考虑佩佩、隐德来希或帕拉斯。",
+              null
+            ]
+          ],
+          "title": "按转职和站位选终局",
+          "tone": 2,
+          "when": "6本"
+        }
+      ],
+      "strategies": [
+        [
+          "集结指示",
+          "可选",
+          "留寻呼模块补三乌萨斯"
+        ],
+        [
+          "不稳定要素",
+          "可选",
+          "用闲牌尝试高一阶干员"
+        ],
+        [
+          "二重奏",
+          "可选",
+          "利用每回合首次晋升的额外奖励"
+        ],
+        [
+          "替身娃娃",
+          "可选",
+          "首卖初始干员时先看商店"
+        ],
+        [
+          "人才锁定",
+          "可选",
+          "资金富余时找高一阶干员"
+        ]
+      ],
+      "summary": "所列开局策略任选其一，优先杰西卡。华法琳紧邻并面向奥尔佳，三乌萨斯、二灵巧、二迅捷就能运转。常规节奏参考，极速模拟不套用。",
+      "tag": "作者图解与本版机制核对",
+      "up": "柠檬味の小小猪（修订图）／卫戍助手",
+      "verdict": "作者两局分别转谢拉格和维多利亚，自述来牌顺利。技能按本局可选配置，升本节点须看资金和防线。此分支以奥尔佳、华法琳同时可用为前提。示例站位按本版特质整理。"
     }
   ],
   "schemaVersion": 1,
