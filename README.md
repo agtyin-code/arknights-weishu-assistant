@@ -2,16 +2,16 @@
 
 ## 更新说明
 
-**0.13.0-preview.10 预览版** · 2026 年 12 月 19 日 · 上一个公开版本 0.13.0-preview.9
+**0.13.0-preview.11 预览版** · 2026 年 12 月 25 日 · 上一个公开版本 0.13.0-preview.10
 
-- **铃兰**的图鉴和离线流派提示已修正。普通只触发身前一格，精锐才触发身前两格。
-- **凛御银灰**的叠层上限加成包括自身。华法琳、阿米娅等八名干员的说明也明确了身前一格的范围。
-- **打法包修订 7** 另行发布，补充六炎的陨星站位和铃兰二本叙的御守取舍。0.13.0-preview.9 也能收到打法，修复内置图鉴请升级程序。
+- **终极和绝境模拟**适配[国服 12 月 23 日调整](https://ak.hypergryph.com/news/6237)。本轮阵容模拟可识别 12 条新增强化，按实际读到的效果估算生命、攻击力、攻速和移速。
+- **图鉴**可查「终极模拟」「绝境模拟」的回合变化，以及「远见」在领袖回合的资金修复。
+- **打法包修订 10** 补充灵巧奥术莱塔尼亚的升本时机和铃兰二本叙的守线选择。已有 0.13.0-preview.9 或更高版本就能独立收到打法。新增敌方强化的计算需要升级程序。
 - **本版为普通更新。** 对局期间后台下载，游戏关闭后再提示安装。
 
-[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/WeishuAssistant-0.13.0-preview.10-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.10/SHA256SUMS.txt)
+[Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/WeishuAssistant-0.13.0-preview.11-win-x64-setup.exe) · [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/WeishuAssistant-0.13.0-preview.11-win-x64-portable.zip) · [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/SHA256SUMS.txt)
 
-[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.10) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+[完整更新说明](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.11) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
 
 ## 这款助手能做什么？
 
@@ -35,7 +35,7 @@
 
 从旧版升级时，先退出助手，再运行新版安装包。适用于 **Windows x64** 和《明日方舟》PC 端。
 
-本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.10 属于普通更新。**
+本版默认启动校验并检查更新，运行中每 30 分钟静默检查，发现可用版本后后台下载。普通更新在游戏关闭后提示，由你确认安装。明确标记为重大或安全更新并附有原因时，才允许在局内提醒。**0.13.0-preview.11 属于普通更新。**
 
 ## 功能目录
 

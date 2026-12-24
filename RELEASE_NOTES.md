@@ -1,3 +1,44 @@
+# 卫戍助手 0.13.0-preview.11 预览版
+
+2026 年 12 月 25 日 · 上一个公开版本 **0.13.0-preview.10**
+
+国服 12 月 23 日闪断后，卫戍协议仍沿用 `V3_1_1`。如果你在打终极或绝境模拟，建议升级到这个版本，让本轮阵容模拟识别新的敌方强化。
+
+## 哪几轮要重新看防线
+
+- **终极模拟**全程敌人攻速提高，第 3 回合起移速也提高。第 3、4 回合敌人血量降低，第 5 回合起血量提高，第 7 回合起攻击力提高。前期别只看血量，先确认阻挡和治疗跟得上。
+- **绝境模拟**第 11 至 15 回合敌人血量提高，留意收尾时能否及时清场。
+- **远见**在领袖回合作战中叠层时，游戏已修复资金发放异常。按已到账资金安排买牌和升本。在图鉴里搜索「远见」或「12月23日」即可回看[官方公告](https://ak.hypergryph.com/news/6237)中的相关改动。
+
+## 估算依据
+
+本轮阵容模拟新增识别 [12 条敌方强化](https://github.com/Kengxxiao/ArknightsGameData/blob/947d8064edd40d0b0174d6cb87525d5153944d84/zh_CN/gamedata/excel/activity_table.json)。只按本轮实际读到的强化计算，各项属性分别核对例外敌人。移速按适用的百分比之和估算。若基础攻速缺失，沿用模拟默认值 100 并注明。未读到完整列表时保留基础属性。模拟结果仍有误差，缺少校准样本时不显示零漏率百分比。
+
+## 独立打法包修订 10
+
+- **灵巧奥术莱塔尼亚**补充坚雷、焰尾开局时的升本取舍与华法琳朝向。六莱需要「一个乐部」在场才有额外攻速。参考[原作者图解](https://www.bilibili.com/video/BV14DUmzWEZi/)和[更新后的焰尾四人终极复盘](https://www.bilibili.com/video/BV1KWSxz4E33/)。
+- **铃兰二本叙**增加老鲤和可露希尔的取舍。老鲤在整备区也能提供下轮资金，可露希尔需要上场才叠层，腾位置前先确认还能否守住。参考[更新后四人终极复盘](https://www.bilibili.com/video/BV1H3UXzxEuh/)。
+
+已安装 0.13.0-preview.9 或更高版本即可独立收到[打法包](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/strategy-packs/V3_1_1/current.json)，下载后下次启动助手生效。上述复盘来自特定组队局，升本仍看当局的费用与阵容。
+
+## 下载与升级
+
+| 文件 | 用途 |
+| --- | --- |
+| [Windows x64 安装包](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/WeishuAssistant-0.13.0-preview.11-win-x64-setup.exe) | 退出旧助手后运行，安装后照常启动。 |
+| [便携版 ZIP](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/WeishuAssistant-0.13.0-preview.11-win-x64-portable.zip) | 完整解压后运行 `启动助手.cmd`。 |
+| [SHA-256 校验文件](https://github.com/agtyin-code/arknights-weishu-assistant/releases/download/v0.13.0-preview.11/SHA256SUMS.txt) | 核对两个下载文件。 |
+
+**本版为普通更新。** 默认启动时校验版本并检查更新，后台每 30 分钟检查一次。安装包在后台下载校验，等游戏关闭后再提示，由你确认安装。
+
+已核对公开活动表、离线波次模拟、图鉴、选阵推荐与更新流程。尚未在闪断后的新对局中逐项核对。
+
+**免费下载和使用，禁止售卖。** 分享或修改时请保留来源、协议与改动说明。详见[开发者协议](https://github.com/agtyin-code/arknights-weishu-assistant/blob/main/LICENSE.md)。
+
+[完整功能介绍](https://github.com/agtyin-code/arknights-weishu-assistant#readme) · [上一公开版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases/tag/v0.13.0-preview.10) · [历史版本](https://github.com/agtyin-code/arknights-weishu-assistant/releases)
+
+---
+
 # 卫戍助手 0.13.0-preview.10 预览版
 
 2026 年 12 月 19 日 · 上一个公开版本 **0.13.0-preview.9**
